@@ -1561,7 +1561,7 @@
         }
 
         .orbit-rotor {
-            --orbit-turn: 28s;
+            --orbit-turn: 84s;
             position: absolute;
             width: 0;
             height: 0;
@@ -1725,7 +1725,8 @@
             position: relative;
             z-index: 3;
             direction: ltr;
-            max-width: 148px;
+            white-space: nowrap;
+            max-width: 168px;
             padding: 10px 14px;
             border-radius: var(--radius-pill);
             border: 1px solid rgba(255, 255, 255, 0.14);
@@ -1797,7 +1798,7 @@
         @media (max-width: 720px) {
             .system-stage { height: 600px; }
             .orbit-core { width: min(180px, 52%); }
-            .orbit-node { max-width: 104px; font-size: 12px; padding: 8px 10px; }
+            .orbit-node { max-width: 132px; font-size: 12px; padding: 8px 10px; }
             .system-note { font-size: 14.5px; bottom: 16px; }
         }
 

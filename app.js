@@ -31,10 +31,11 @@ function content() {
 
 const SYSTEM_PARTS = [
     { key: 'cyber', label: 'Cybersecurity', angle: -90, color: '#3DDC97' },
-    { key: 'design', label: 'Design', angle: -18, color: '#7DD3FC' },
-    { key: 'product', label: 'Product', angle: 54, color: '#F472B6' },
-    { key: 'business', label: 'Business', angle: 126, color: '#E7B089' },
-    { key: 'creativity', label: 'Creativity', angle: 198, color: '#C084FC' }
+    { key: 'design', label: 'Design', angle: -30, color: '#7DD3FC' },
+    { key: 'product', label: 'Product', angle: 30, color: '#F472B6' },
+    { key: 'devops', label: 'Dev-Ops', angle: 90, color: '#F2D57E' },
+    { key: 'business', label: 'Business', angle: 150, color: '#E7B089' },
+    { key: 'creativity', label: 'Creativity', angle: 210, color: '#C084FC' }
 ];
 
 function systemMarkup() {
