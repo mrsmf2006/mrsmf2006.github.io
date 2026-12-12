@@ -3,27 +3,196 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101114">
+  <meta name="theme-color" content="#f7faf9">
+  <meta name="description" content="نسیم؛ آزمون‌های تستی برای سنجش آمادگی و تمرین هدفمند.">
   <meta name="robots" content="index, follow">
-  <title>نسیم‌فین | NasimFin</title>
-  <meta name="description" content="نسیم‌فین؛ صفحه معرفی و اطلاعات.">
+  <title>نسیم | آزمون بده، آماده‌تر شو</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <style>
-    :root { color-scheme: dark; --bg:#101114; --panel:#191b20; --text:#f4f1e9; --muted:#a8a6a0; --gold:#d5b36a; }
-    * { box-sizing: border-box; }
-    body { margin:0; min-height:100vh; display:grid; place-items:center; padding:24px; background:radial-gradient(ellipse at 50% 0%, #29251b 0, var(--bg) 55%); color:var(--text); font-family:Tahoma,Arial,sans-serif; }
-    main { width:min(720px,100%); padding:clamp(28px,6vw,56px); border:1px solid #ffffff18; border-radius:24px; background:var(--panel); text-align:center; box-shadow:0 24px 80px #0006; }
-    .mark { width:58px; height:58px; margin:0 auto 22px; display:grid; place-items:center; border:1px solid #d5b36a88; border-radius:18px; color:var(--gold); font-size:26px; }
-    h1 { margin:0 0 12px; font-size:clamp(30px,6vw,46px); }
-    p { margin:0; color:var(--muted); line-height:2; font-size:16px; }
-    .en { direction:ltr; font-size:13px; letter-spacing:2px; color:var(--gold); margin-top:16px; }
+    :root{--green:#08b895;--green-dark:#079d81;--ink:#172b35;--muted:#71818a;--paper:#fff;--wash:#f4f8f7;--line:#e7efec;--navy:#263c60;--shadow:0 24px 70px rgba(29,66,61,.10)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"Vazirmatn",Tahoma,sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .container{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+    .topbar{height:82px;background:rgba(248,250,249,.92);border-bottom:1px solid rgba(30,70,62,.05);display:flex;align-items:center;position:sticky;top:0;z-index:20;backdrop-filter:blur(16px)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:inline-flex;align-items:center;gap:10px;font-weight:900;font-size:23px;letter-spacing:-1px}
+    .brand-mark{width:42px;height:42px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(145deg,#11c9a4,#078e9b);color:white;box-shadow:0 8px 18px #08b89535;font-size:23px}
+    .brand small{display:block;font-size:9px;letter-spacing:2px;color:#7a8a8b;font-weight:700;line-height:1;margin-top:1px;direction:ltr}
+    .navlinks{display:flex;align-items:center;gap:30px;color:#66767b;font-size:13px;font-weight:600}
+    .navlinks a{transition:color .2s}.navlinks a:hover{color:var(--green-dark)}
+    .nav-cta{padding:10px 18px;border:1px solid #bcebe0;border-radius:12px;color:var(--green-dark);font-size:12px;font-weight:700;transition:.2s}
+    .nav-cta:hover{background:#eafff8;transform:translateY(-2px)}
+    .hero{position:relative;overflow:hidden;padding:88px 0 96px;background:radial-gradient(ellipse at 82% 45%,#e9fbf5 0,rgba(233,251,245,0) 37%),linear-gradient(180deg,#fff 0%,#fbfdfc 100%)}
+    .hero:before{content:"";position:absolute;width:420px;height:420px;border:1px solid #e8f4ef;border-radius:50%;right:-230px;top:-210px;box-shadow:0 0 0 45px #f7fbf9,0 0 0 90px #fbfdfc}
+    .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:54px;position:relative}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid #d6f1e8;border-radius:999px;background:#f2fcf8;color:#078e77;font-size:12px;font-weight:700;margin-bottom:22px}
+    .eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px #08b8951c}
+    h1{font-size:clamp(34px,4.6vw,57px);line-height:1.55;letter-spacing:-1.6px;margin:0 0 18px;font-weight:900}
+    h1 em{font-style:normal;color:var(--green-dark);position:relative;white-space:nowrap}
+    h1 em:after{content:"";position:absolute;right:0;bottom:2px;width:100%;height:8px;background:#baf1df;z-index:-1;border-radius:20px}
+    .hero-copy{max-width:530px;color:#6b7b80;font-size:15px;line-height:2.35;margin:0 0 28px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 21px;border-radius:12px;font-size:13px;font-weight:800;transition:transform .2s,box-shadow .2s,background .2s}
+    .btn:hover{transform:translateY(-3px)}
+    .btn-primary{background:var(--green);color:white;box-shadow:0 12px 24px #08b89535}
+    .btn-primary:hover{background:var(--green-dark);box-shadow:0 15px 28px #08b89545}
+    .btn-outline{border:1px solid #b9e8dc;color:#078f78;background:#fff}
+    .btn-outline:hover{background:#effcf7}
+    .hero-art{position:relative;min-height:370px;display:grid;place-items:center}
+    .art-glow{position:absolute;width:340px;height:270px;border-radius:50%;background:#d9f7ed;filter:blur(2px);transform:rotate(-12deg)}
+    .art-card{position:relative;width:min(100%,470px);padding:24px;border:1px solid #fff;background:rgba(255,255,255,.82);border-radius:28px;box-shadow:var(--shadow);transform:rotate(-2deg)}
+    .chart-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
+    .chart-title{font-weight:800;font-size:14px}.chart-sub{font-size:10px;color:#9aa8a9;margin-top:4px}
+    .chart-pill{background:#e9faf4;color:#079777;border-radius:8px;padding:6px 9px;font-size:10px;font-weight:700}
+    .chart{height:190px;display:flex;align-items:end;gap:15px;padding:14px 14px 0;border-radius:16px;background:linear-gradient(180deg,#f5fbf8,#fff)}
+    .bar-wrap{height:100%;flex:1;display:flex;align-items:end;justify-content:center;position:relative}
+    .bar{width:min(34px,75%);height:var(--h);border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#25d4ac,#0aa98e);box-shadow:0 5px 12px #08b89520;position:relative}
+    .bar:nth-child(odd){background:linear-gradient(180deg,#8bdcca,#45bda6)}
+    .bar-wrap span{position:absolute;bottom:-23px;font-size:9px;color:#9ba9aa}
+    .chart-foot{display:flex;align-items:center;gap:8px;margin-top:36px;font-size:11px;color:#75868a}
+    .chart-foot b{color:#079777}
+    .float-note{position:absolute;left:-4px;bottom:28px;background:#fff;border:1px solid #e8f2ee;padding:13px 16px;border-radius:15px;box-shadow:0 14px 35px #234d4012;font-size:11px;color:#687b7b;transform:rotate(4deg)}
+    .float-note strong{display:block;color:#078e77;font-size:17px}
+    .section{padding:76px 0}
+    .section-head{text-align:center;margin-bottom:30px}
+    .section-kicker{color:var(--green-dark);font-size:11px;font-weight:800;letter-spacing:1px}
+    h2{font-size:clamp(23px,3vw,31px);margin:8px 0 9px;font-weight:900;letter-spacing:-.7px}
+    .section-desc{margin:0;color:#829094;font-size:13px;line-height:2}
+    .faq{background:#fff}
+    .faq-list{max-width:880px;margin:34px auto 0;display:grid;gap:12px}
+    .faq-item{border:1px solid var(--line);border-radius:15px;background:#fff;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+    .faq-item[open]{border-color:#b9eadc;box-shadow:0 12px 30px #1c80600b}
+    .faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:15px;padding:19px 21px;font-size:14px;font-weight:700;color:#42545b}
+    .faq-item summary::-webkit-details-marker{display:none}
+    .faq-item summary:before{content:"+";width:28px;height:28px;flex:none;display:grid;place-items:center;border-radius:9px;background:#edfaf5;color:var(--green-dark);font-size:20px;font-weight:500;transition:.2s}
+    .faq-item[open] summary:before{content:"−";background:var(--green);color:white}
+    .faq-answer{padding:0 64px 19px;color:#77868a;font-size:13px;line-height:2.2}
+    .telegram{padding:70px 0;background:linear-gradient(120deg,#08b28f,#04c4a0);color:white;position:relative;overflow:hidden}
+    .telegram:before,.telegram:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%;width:320px;height:320px;top:-180px;right:-80px}
+    .telegram:after{width:430px;height:430px;top:auto;right:auto;bottom:-330px;left:-90px}
+    .telegram-inner{position:relative;text-align:center;z-index:1}
+    .telegram-icon{width:44px;height:44px;margin:0 auto 15px;border:1px solid #ffffff55;border-radius:14px;display:grid;place-items:center;font-size:20px}
+    .telegram h2{margin:0 0 8px;font-size:clamp(21px,3vw,29px)}
+    .telegram p{margin:0 0 22px;color:#e3fff7;font-size:14px}
+    .telegram .btn{border:1px solid #ffffffa6;color:#fff;background:#078f7d22}
+    .telegram .btn:hover{background:#ffffff20}
+    footer{padding:50px 0 22px;background:#293f63;color:#e9f1f5}
+    .footer-card{display:grid;grid-template-columns:1.2fr 1fr auto;align-items:center;gap:28px;padding:28px 30px;border:1px solid #ffffff20;border-radius:20px;background:#ffffff08}
+    .footer-brand{font-weight:900;font-size:17px;display:flex;align-items:center;gap:10px}
+    .footer-brand .brand-mark{width:35px;height:35px;font-size:18px}
+    .footer-copy{font-size:11px;line-height:2.1;color:#c0ccda;margin-top:9px;max-width:400px}
+    .footer-links{display:flex;flex-direction:column;gap:10px;font-size:12px;color:#d0dbe4}
+    .footer-links a:hover{color:#62e1c2}
+    .social{display:flex;gap:9px;align-items:center;justify-content:flex-end}
+    .social a{width:40px;height:40px;display:grid;place-items:center;border-radius:12px;border:1px solid #ffffff35;font-size:17px;transition:.2s}
+    .social a:hover{background:#08b895;border-color:#08b895}
+    .copyright{text-align:center;color:#aab8ca;font-size:10px;padding-top:22px}
+    @media(max-width:800px){.hero{padding:58px 0 65px}.hero-grid{grid-template-columns:1fr;gap:25px}.hero-copy{max-width:650px}.hero-art{min-height:300px;grid-row:1}.art-card{max-width:420px}.float-note{left:5%;bottom:8px}.footer-card{grid-template-columns:1fr 1fr}.social{justify-content:flex-start}}
+    @media(max-width:560px){.container{width:min(100% - 32px,1120px)}.topbar{height:70px}.brand{font-size:20px}.brand-mark{width:37px;height:37px}.navlinks{gap:14px;font-size:11px}.nav-cta{display:none}.hero{padding:38px 0 52px}.hero-grid{gap:12px}.hero-art{min-height:255px}.art-card{padding:17px;border-radius:20px}.chart{height:145px;gap:9px}.art-glow{width:260px;height:210px}.float-note{font-size:9px;padding:9px 12px}.float-note strong{font-size:14px}h1{font-size:34px;line-height:1.6}.hero-copy{font-size:13px}.btn{padding:12px 15px;font-size:12px}.section{padding:57px 0}.faq-item summary{font-size:12px;padding:16px}.faq-answer{padding:0 58px 16px;font-size:12px}.telegram{padding:55px 0}.footer-card{grid-template-columns:1fr;gap:20px;padding:22px}.social{justify-content:flex-start}.footer-links{flex-direction:row;flex-wrap:wrap;gap:16px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
   </style>
 </head>
 <body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="نسیم، صفحه اصلی"><span class="brand-mark">ن</span><span>نسیم<small>NASIM</small></span></a>
+      <nav class="navlinks" aria-label="منوی اصلی">
+        <a href="#home">صفحه اصلی</a>
+        <a href="#faq">سوالات متداول</a>
+        <a href="#contact">ارتباط با ما</a>
+      </nav>
+      <a class="nav-cta" href="https://t.me/vanasim_ir" target="_blank" rel="noopener">کانال تلگرام ↗</a>
+    </div>
+  </header>
+
   <main>
-    <div class="mark" aria-hidden="true">ن</div>
-    <h1>نسیم‌فین</h1>
-    <p>به صفحه‌ی نسیم‌فین خوش آمدید.</p>
-    <div class="en">NASIMFIN</div>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow"><i></i> تمرین هدفمند، آمادگی بیشتر</div>
+          <h1>از خرید کتاب‌های تست‌زنی<br><em>بی‌نیاز شو!</em></h1>
+          <p class="hero-copy">فقط خواندن پاسخ‌ها کافی نیست؛ خودت را با آزمون‌های نسیم بسنج. سوالات را حل کن، پاسخ‌هایت را بررسی کن و قبل از آزمون اصلی، نقاط قوت و ضعف خودت را بهتر بشناس.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#faq">آشنایی با آزمون‌ها <span>←</span></a>
+            <a class="btn btn-outline" href="https://t.me/vanasim_ir" target="_blank" rel="noopener">عضویت در کانال تلگرام <span>↗</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="تصویر نمودار پیشرفت در آزمون‌ها">
+          <div class="art-glow"></div>
+          <div class="art-card">
+            <div class="chart-head"><div><div class="chart-title">مسیر پیشرفت تو</div><div class="chart-sub">هر تمرین، یک قدم جلوتر</div></div><span class="chart-pill">آزمون نسیم</span></div>
+            <div class="chart">
+              <div class="bar-wrap"><div class="bar" style="--h:35%"></div><span>۱</span></div>
+              <div class="bar-wrap"><div class="bar" style="--h:52%"></div><span>۲</span></div>
+              <div class="bar-wrap"><div class="bar" style="--h:44%"></div><span>۳</span></div>
+              <div class="bar-wrap"><div class="bar" style="--h:68%"></div><span>۴</span></div>
+              <div class="bar-wrap"><div class="bar" style="--h:61%"></div><span>۵</span></div>
+              <div class="bar-wrap"><div class="bar" style="--h:88%"></div><span>۶</span></div>
+            </div>
+            <div class="chart-foot"><b>↗</b> با تمرین و تحلیل، مسیرت را دقیق‌تر بشناس</div>
+          </div>
+          <div class="float-note">قدم‌به‌قدم تا تسلط<strong>ادامه بده!</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">پاسخ پرسش‌هایت اینجاست</span>
+          <h2>سوالات متداول <span style="color:var(--green)">/</span></h2>
+          <p class="section-desc">پیش از شروع، پاسخ چند سوال رایج را بخوان.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>آزمون برای چه کسانی مناسب است؟</summary>
+            <div class="faq-answer">برای داوطلبانی که می‌خواهند به‌جای مطالعه‌ی صرف، آموخته‌هایشان را با پاسخ‌دادن به سوالات تستی بسنجند و برای آزمون اصلی آماده‌تر شوند.</div>
+          </details>
+          <details class="faq-item">
+            <summary>در حال حاضر چند آزمون در دسترس است؟</summary>
+            <div class="faq-answer">فهرست آزمون‌های فعال ممکن است تغییر کند. برای اطلاع از آخرین آزمون‌ها و اطلاعیه‌ها، کانال تلگرام نسیم را دنبال کن.</div>
+          </details>
+          <details class="faq-item">
+            <summary>بعد از آزمون چه چیزی می‌فهمم؟</summary>
+            <div class="faq-answer">آزمون فرصتی برای سنجش دانسته‌ها و پیدا کردن مباحثی است که به تمرین بیشتری نیاز دارند. نتیجه را بهانه‌ای برای اصلاح مسیر مطالعه‌ات قرار بده.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="telegram" id="contact">
+      <div class="container telegram-inner">
+        <div class="telegram-icon">➤</div>
+        <h2>کد تخفیف ۱۰۰٪ را از کانال تلگرام نسیم سرمایه بگیر!</h2>
+        <p dir="ltr">@vanasim_ir</p>
+        <a class="btn" href="https://t.me/vanasim_ir" target="_blank" rel="noopener">ورود به تلگرام <span>↗</span></a>
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-card">
+        <div>
+          <div class="footer-brand"><span class="brand-mark">ن</span> نسیم سرمایه</div>
+          <p class="footer-copy">با آزمون‌های نسیم، سرمایه‌ی سوال‌ها را حل کن و پاسخ‌هایت را مرور کن. تا قبل از آزمون اصلی، یک‌بار دانسته‌هایت را محک بزن.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#home">صفحه اصلی</a>
+          <a href="#faq">سوالات متداول</a>
+          <a href="https://t.me/vanasim_ir" target="_blank" rel="noopener">کانال تلگرام</a>
+        </div>
+        <div class="social">
+          <a href="https://t.me/vanasim_ir" target="_blank" rel="noopener" aria-label="تلگرام">➤</a>
+        </div>
+      </div>
+      <div class="copyright">© نسیم سرمایه | استفاده از مطالب با ذکر منبع مجاز است.</div>
+    </div>
+  </footer>
 </body>
 </html>
