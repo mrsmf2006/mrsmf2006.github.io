@@ -95,6 +95,78 @@
     .copyright{text-align:center;color:#aab8ca;font-size:10px;padding-top:22px}
     @media(max-width:800px){.hero{padding:58px 0 65px}.hero-grid{grid-template-columns:1fr;gap:25px}.hero-copy{max-width:650px}.hero-art{min-height:300px;grid-row:1}.art-card{max-width:420px}.float-note{left:5%;bottom:8px}.footer-card{grid-template-columns:1fr 1fr}.social{justify-content:flex-start}}
     @media(max-width:560px){.container{width:min(100% - 32px,1120px)}.topbar{height:70px}.brand{font-size:20px}.brand-mark{width:37px;height:37px}.navlinks{gap:14px;font-size:11px}.nav-cta{display:none}.hero{padding:38px 0 52px}.hero-grid{gap:12px}.hero-art{min-height:255px}.art-card{padding:17px;border-radius:20px}.chart{height:145px;gap:9px}.art-glow{width:260px;height:210px}.float-note{font-size:9px;padding:9px 12px}.float-note strong{font-size:14px}h1{font-size:34px;line-height:1.6}.hero-copy{font-size:13px}.btn{padding:12px 15px;font-size:12px}.section{padding:57px 0}.faq-item summary{font-size:12px;padding:16px}.faq-answer{padding:0 58px 16px;font-size:12px}.telegram{padding:55px 0}.footer-card{grid-template-columns:1fr;gap:20px;padding:22px}.social{justify-content:flex-start}.footer-links{flex-direction:row;flex-wrap:wrap;gap:16px}}
+    /* Mobile layout refinements */
+    @media(max-width:800px){
+      .container{width:min(100% - 36px,680px)}
+      .hero-grid{grid-template-columns:minmax(0,1fr);gap:30px}
+      .hero-content{min-width:0}
+      .hero-art{grid-row:auto;min-height:280px;width:100%;max-width:520px;margin-inline:auto}
+      .hero-copy{max-width:none}
+      .footer-card{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+      .footer-card>div:first-child{grid-column:1/-1}
+    }
+    @media(max-width:600px){
+      html{scroll-padding-top:76px}
+      .container{width:calc(100% - 32px)}
+      .topbar{height:auto;min-height:66px;padding:10px 0}
+      .nav{gap:10px;flex-wrap:wrap}
+      .brand{font-size:19px;gap:7px;flex:none}
+      .brand-mark{width:35px;height:35px;border-radius:11px;font-size:19px}
+      .navlinks{gap:clamp(9px,3vw,16px);font-size:11px;flex:1;justify-content:flex-end;white-space:nowrap}
+      .nav-cta{display:none}
+      .hero{padding:34px 0 46px}
+      .hero-grid{gap:20px}
+      .eyebrow{font-size:11px;margin-bottom:14px}
+      h1{font-size:clamp(29px,8.5vw,37px);line-height:1.55;letter-spacing:-.8px;margin-bottom:13px}
+      h1 br{display:none}
+      .hero-copy{font-size:13px;line-height:2.15;margin-bottom:17px}
+      .exam-focus{font-size:12px;line-height:2.05;padding:11px 12px;margin:0 0 20px}
+      .actions{display:grid;grid-template-columns:1fr;gap:10px}
+      .btn{width:100%;min-height:46px;padding:12px 14px;font-size:12px}
+      .hero-art{min-height:230px;margin-top:3px}
+      .art-glow{width:min(75vw,270px);height:190px}
+      .art-card{width:100%;padding:16px;border-radius:19px;transform:none}
+      .chart-head{margin-bottom:13px}
+      .chart-title{font-size:13px}
+      .chart{height:125px;gap:8px;padding:10px 8px 0}
+      .bar{max-width:26px}
+      .chart-foot{font-size:10px;margin-top:29px;line-height:1.8}
+      .float-note{left:0;bottom:-13px;padding:8px 11px;font-size:9px}
+      .float-note strong{font-size:13px}
+      .section{padding:48px 0}
+      .section-head{margin-bottom:22px}
+      h2{font-size:23px}
+      .section-desc{font-size:12px}
+      .faq-list{margin-top:22px;gap:9px}
+      .faq-item{border-radius:12px}
+      .faq-item summary{gap:10px;padding:13px;font-size:12px;line-height:1.9}
+      .faq-item summary:before{width:25px;height:25px;font-size:17px}
+      .faq-answer{padding:0 48px 14px;font-size:12px;line-height:2.1}
+      .telegram{padding:46px 0}
+      .telegram h2{font-size:20px;line-height:1.9}
+      .telegram p{font-size:13px}
+      footer{padding:30px 0 16px}
+      .footer-card{grid-template-columns:1fr;gap:17px;padding:19px;border-radius:16px}
+      .footer-card>div:first-child{grid-column:auto}
+      .footer-copy{font-size:11px}
+      .footer-links{flex-direction:row;flex-wrap:wrap;gap:12px 18px;font-size:11px}
+      .social{justify-content:flex-start}
+      .copyright{font-size:9px;line-height:1.9}
+    }
+    @media(max-width:370px){
+      .container{width:calc(100% - 26px)}
+      .nav{gap:7px}
+      .brand{font-size:17px}
+      .brand-mark{width:31px;height:31px;font-size:17px}
+      .navlinks{font-size:10px;gap:8px}
+      .hero{padding-top:27px}
+      h1{font-size:29px}
+      .hero-art{min-height:210px}
+      .art-card{padding:13px}
+      .chart{height:112px;gap:5px}
+      .chart-pill{font-size:9px;padding:5px 7px}
+      .faq-item summary{font-size:11px}
+    }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
   </style>
 </head>
