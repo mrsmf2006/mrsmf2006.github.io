@@ -168,6 +168,22 @@
       .faq-item summary{font-size:11px}
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+    /* Exam catalog */
+    .exam-catalog{padding:78px 0;background:linear-gradient(180deg,#f5fbf8,#fff)}
+    .exam-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:980px;margin:34px auto 0}
+    .exam-card{position:relative;display:flex;align-items:flex-start;gap:15px;padding:20px;border:1px solid var(--line);border-radius:17px;background:#fff;box-shadow:0 8px 24px #214f4010;min-width:0}
+    .exam-card.active{border:1.5px solid #8cddc7;background:linear-gradient(120deg,#f0fcf7,#fff);box-shadow:0 14px 35px #08b89518}
+    .exam-number{width:38px;height:38px;flex:none;display:grid;place-items:center;border-radius:12px;background:#eaf9f3;color:#078e77;font-weight:900}
+    .exam-card h3{margin:0 0 5px;font-size:14px;font-weight:900}
+    .exam-card p{margin:0;color:#7a898c;font-size:11px;line-height:2}
+    .exam-status{display:inline-flex;margin-top:10px;padding:4px 9px;border-radius:999px;background:#eef2f1;color:#73817f;font-size:10px;font-weight:800}
+    .active .exam-status{background:#dff8ee;color:#07856f}
+    .exam-card .card-link{display:inline-flex;margin-top:12px;color:#078e77;font-size:12px;font-weight:900}
+    .exam-card.disabled{opacity:.76;background:#fbfcfc}
+    .catalog-note{max-width:980px;margin:18px auto 0;color:#84918f;font-size:11px;line-height:2}
+    @media(max-width:650px){.exam-grid{grid-template-columns:1fr;gap:10px}.exam-card{padding:16px}.exam-catalog{padding:55px 0}}
+
   </style>
 </head>
 <body>
@@ -176,7 +192,9 @@
       <a class="brand" href="#home" aria-label="نسیم، صفحه اصلی"><span class="brand-mark">ن</span><span>نسیم<small>NASIM</small></span></a>
       <nav class="navlinks" aria-label="منوی اصلی">
         <a href="#home">صفحه اصلی</a>
-        <a href="#faq">سوالات متداول</a>
+        <a href="#exams">آزمون‌ها</a>
+        <a href="#exams">فهرست آزمون‌ها</a>
+          <a href="#faq">سوالات متداول</a>
         <a href="#contact">ارتباط با ما</a>
       </nav>
       <a class="nav-cta" href="https://t.me/vanasim_ir" target="_blank" rel="noopener">کانال تلگرام ↗</a>
@@ -190,9 +208,9 @@
           <div class="eyebrow"><i></i> تمرین هدفمند، آمادگی بیشتر</div>
           <h1>از خرید کتاب‌های تست‌زنی<br><em>بی‌نیاز شو!</em></h1>
           <p class="hero-copy">فقط خواندن پاسخ‌ها کافی نیست؛ خودت را با آزمون‌های نسیم بسنج. سوالات را حل کن، پاسخ‌هایت را بررسی کن و قبل از آزمون اصلی، نقاط قوت و ضعف خودت را بهتر بشناس.</p>
-          <div class="exam-focus"><strong>شبیه‌ساز آزمون اصول بازار سرمایه</strong><br>به‌همراه انواع آزمون‌های آمادگی برای تمرین و سنجش دانش تخصصی</div>
+          <div class="exam-focus"><strong>آزمون اصول بازار سرمایه</strong><br>اولین گام برای ورود حرفه‌ای به بازار سرمایه؛ فعلاً این آزمون در نسیم فعال است و شش عنوان دیگر به‌زودی اضافه می‌شوند.</div>
           <div class="actions">
-            <a class="btn btn-primary" href="#faq">آشنایی با آزمون‌ها <span>←</span></a>
+            <a class="btn btn-primary" href="#exams">ورود به آزمون اصول بازار سرمایه <span>←</span></a>
             <a class="btn btn-outline" href="https://t.me/vanasim_ir" target="_blank" rel="noopener">عضویت در کانال تلگرام <span>↗</span></a>
           </div>
         </div>
@@ -215,6 +233,30 @@
       </div>
     </section>
 
+
+    <section class="section exam-catalog" id="exams">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">مسیر گواهینامه‌های حرفه‌ای</span>
+          <h2>آزمون‌های بازار سرمایه</h2>
+          <p class="section-desc">از آزمون پایه شروع کن و مسیر تخصصی خودت را مرحله‌به‌مرحله ادامه بده.</p>
+        </div>
+        <div class="exam-grid">
+          <article class="exam-card active">
+            <span class="exam-number">۰۱</span>
+            <div><h3>گواهینامه اصول بازار سرمایه</h3><p>مفاهیم پایه بازار سرمایه، ابزارها، نهادها و مقررات؛ نقطه شروع مسیر گواهینامه‌های حرفه‌ای.</p><span class="exam-status">● فعال</span><br><a class="card-link" href="./osool/">ورود و شروع آزمون ←</a></div>
+          </article>
+          <article class="exam-card disabled" aria-disabled="true"><span class="exam-number">۰۲</span><div><h3>گواهینامه تحلیلگری بازار سرمایه</h3><p>برای توسعه مهارت تحلیل و ارزیابی ابزارها و فرصت‌های سرمایه‌گذاری.</p><span class="exam-status">به‌زودی</span></div></article>
+          <article class="exam-card disabled" aria-disabled="true"><span class="exam-number">۰۳</span><div><h3>گواهینامه معامله‌گری بازار سرمایه</h3><p>مباحث تخصصی معاملات و سازوکار فعالیت در بازارهای مالی.</p><span class="exam-status">به‌زودی</span></div></article>
+          <article class="exam-card disabled" aria-disabled="true"><span class="exam-number">۰۴</span><div><h3>گواهینامه مدیریت سبد اوراق بهادار</h3><p>مفاهیم تشکیل، مدیریت و ارزیابی سبد سرمایه‌گذاری.</p><span class="exam-status">به‌زودی</span></div></article>
+          <article class="exam-card disabled" aria-disabled="true"><span class="exam-number">۰۵</span><div><h3>گواهینامه کارشناسی عرضه و پذیرش</h3><p>فرآیندها و الزامات عرضه و پذیرش اوراق بهادار در بازار سرمایه.</p><span class="exam-status">به‌زودی</span></div></article>
+          <article class="exam-card disabled" aria-disabled="true"><span class="exam-number">۰۶</span><div><h3>گواهینامه مدیریت نهادهای بازار سرمایه</h3><p>دانش موردنیاز برای شناخت و مدیریت نهادهای فعال در بازار سرمایه.</p><span class="exam-status">به‌زودی</span></div></article>
+          <article class="exam-card disabled" aria-disabled="true"><span class="exam-number">۰۷</span><div><h3>گواهینامه ارزشیابی اوراق بهادار</h3><p>مبانی ارزش‌گذاری و ارزیابی اوراق بهادار و دارایی‌های مالی.</p><span class="exam-status">به‌زودی</span></div></article>
+        </div>
+        <p class="catalog-note">وضعیت «فعال» در این صفحه به معنی در دسترس بودن آزمون تمرینی نسیم است و به‌منزله ثبت‌نام یا صدور گواهینامه رسمی سازمان بورس نیست.</p>
+      </div>
+    </section>
+
     <section class="section faq" id="faq">
       <div class="container">
         <div class="section-head">
@@ -229,7 +271,7 @@
           </details>
           <details class="faq-item">
             <summary>در حال حاضر چند آزمون در دسترس است؟</summary>
-            <div class="faq-answer">فهرست آزمون‌های فعال ممکن است تغییر کند. برای اطلاع از آخرین آزمون‌ها و اطلاعیه‌ها، کانال تلگرام نسیم را دنبال کن.</div>
+            <div class="faq-answer">از میان هفت عنوان گواهینامه حرفه‌ای معرفی‌شده، فعلاً آزمون تمرینی اصول بازار سرمایه در نسیم فعال است و شش عنوان دیگر در وضعیت به‌زودی قرار دارند.</div>
           </details>
           <details class="faq-item">
             <summary>بعد از آزمون چه چیزی می‌فهمم؟</summary>
