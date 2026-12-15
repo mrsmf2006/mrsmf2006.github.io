@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7faf9">
+<meta name="description" content="آزمون تمرینی اصول بازار سرمایه در نسیم سرمایه">
+<title>آزمون تمرینی اصول بازار سرمایه | نسیم</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--g:#08b895;--gd:#078d76;--ink:#172b35;--muted:#71818a;--line:#e7efec;--wash:#f4f8f7}
+*{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(850px,calc(100% - 32px));margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);padding:17px 0}.nav{display:flex;justify-content:space-between;align-items:center;font-weight:900}.nav a:last-child{font-size:12px;color:var(--gd)}
+main{padding:42px 0 70px}.intro,.quiz,.result{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 15px 40px #214f400b}
+.kicker{font-size:11px;color:var(--gd);font-weight:900}.intro h1{font-size:clamp(23px,5vw,34px);margin:8px 0}.intro p{font-size:13px;color:var(--muted);line-height:2.2;margin:0}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.meta span{background:#effaf6;color:#087e6b;border-radius:9px;padding:7px 11px;font-size:11px;font-weight:700}
+.quiz{margin-top:16px}.progress-head{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;margin-bottom:10px}.track{height:7px;background:#edf3f1;border-radius:9px;overflow:hidden}.track div{height:100%;width:0;background:var(--g);transition:width .2s}
+.qtitle{font-size:17px;line-height:2;margin:22px 0 17px}.options{display:grid;gap:10px}.option{display:flex;gap:11px;align-items:center;text-align:right;width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:white;color:var(--ink);font:inherit;font-size:13px;cursor:pointer}.option:hover{border-color:#9cddcc;background:#f8fdfa}.option.selected{border-color:var(--g);background:#effbf6}.option:disabled{cursor:default}.option.correct{border-color:#39b88e;background:#edfaf4}.option.wrong{border-color:#e5a1a1;background:#fff5f5}.letter{width:27px;height:27px;flex:none;border-radius:8px;background:#eff4f2;display:grid;place-items:center;font-size:11px;font-weight:900}
+.feedback{margin-top:13px;font-size:12px;line-height:2;color:var(--muted);min-height:24px}.controls{display:flex;justify-content:space-between;gap:10px;margin-top:18px}.btn{border:0;border-radius:11px;padding:12px 19px;font:inherit;font-size:12px;font-weight:800;cursor:pointer}.primary{background:var(--g);color:#fff}.primary:disabled{opacity:.4;cursor:not-allowed}.secondary{background:#eff5f2;color:#50645e}
+.result{margin-top:16px;text-align:center;display:none}.result h2{margin:8px}.score{font-size:42px;color:var(--gd);font-weight:900}.result p{font-size:13px;color:var(--muted);line-height:2}
+.disclaimer{font-size:10px;color:#899694;line-height:2;margin:17px 4px}
+@media(max-width:550px){main{padding-top:25px}.intro,.quiz,.result{padding:19px;border-radius:16px}.qtitle{font-size:15px}.option{font-size:12px;padding:11px}}
+</style></head>
+<body>
+<header><div class="wrap nav"><a href="../">نسیم سرمایه</a><a href="../#exams">بازگشت به فهرست آزمون‌ها ←</a></div></header>
+<main class="wrap">
+<section class="intro"><span class="kicker">آزمون شماره ۰۱ · مسیر گواهینامه‌های حرفه‌ای</span><h1>آزمون تمرینی اصول بازار سرمایه</h1><p>دانسته‌هایت را در یک آزمون کوتاه بسنج. هر سؤال را پاسخ بده و در پایان، نتیجه و پاسخ درست را مرور کن. این نسخه یک نمونه تمرینی است، نه آزمون رسمی یا بانک جامع سؤالات.</p><div class="meta"><span>۵ سؤال نمونه</span><span>چهارگزینه‌ای</span><span>نمایش پاسخ پس از هر سؤال</span></div></section>
+<section class="quiz" id="quiz">
+<div class="progress-head"><span id="counter">سؤال ۱ از ۵</span><span id="answered">۰ پاسخ ثبت‌شده</span></div><div class="track"><div id="bar"></div></div>
+<h2 class="qtitle" id="question"></h2><div class="options" id="options"></div><div class="feedback" id="feedback" aria-live="polite"></div>
+<div class="controls"><button class="btn secondary" id="restart" type="button">شروع مجدد</button><button class="btn primary" id="next" type="button" disabled>سؤال بعدی ←</button></div>
+</section>
+<section class="result" id="result"><span class="kicker">نتیجه تمرین</span><div class="score" id="score"></div><h2 id="grade"></h2><p id="summary"></p><button class="btn primary" id="again" type="button">تکرار آزمون</button></section>
+<p class="disclaimer">توجه: پرسش‌های این صفحه برای تمرین مفاهیم پایه و به‌صورت تألیفی تهیه شده‌اند. برای آمادگی کامل، منابع و سرفصل‌های رسمی و آخرین اطلاعیه‌های مرجع برگزارکننده آزمون را ملاک قرار بده.</p>
+</main>
+<script>
+const questions=[
+{q:"بازار اولیه اوراق بهادار چه زمانی شکل می‌گیرد؟",a:["هنگام معامله اوراق منتشرشده بین سرمایه‌گذاران","هنگام عرضه و فروش اولیه اوراق بهادار توسط ناشر","هنگام پرداخت سود نقدی سهام","هنگام انتشار گزارش‌های مالی شرکت"],c:1,e:"در بازار اولیه، اوراق بهادار برای نخستین بار از سوی ناشر عرضه می‌شود و منابع مالی به ناشر می‌رسد."},
+{q:"کدام گزینه تعریف دقیق‌تری از نقدشوندگی یک دارایی است؟",a:["میزان سود قطعی دارایی","امکان تبدیل دارایی به وجه نقد با سرعت و هزینه کم، بدون اثر قابل‌توجه بر قیمت","ثبات همیشگی قیمت دارایی","میزان مالیات پرداختی برای دارایی"],c:1,e:"نقدشوندگی به سرعت و سهولت تبدیل دارایی به وجه نقد، با هزینه و اثر قیمتی محدود، اشاره دارد."},
+{q:"وظیفه اصلی نهاد ناظر در بازار سرمایه چیست؟",a:["تضمین سود سرمایه‌گذاران","تعیین قیمت روزانه همه اوراق","نظارت بر رعایت قوانین و حمایت از سلامت و شفافیت بازار","خریدوفروش مستقیم سهام به‌جای سرمایه‌گذاران"],c:2,e:"نهاد ناظر بر اجرای مقررات، شفافیت و سلامت بازار نظارت می‌کند؛ سود سرمایه‌گذاری را تضمین نمی‌کند."},
+{q:"تنوع‌بخشی در سبد سرمایه‌گذاری عمدتاً با چه هدفی انجام می‌شود؟",a:["حذف کامل ریسک سرمایه‌گذاری","کاهش ریسک غیرسیستماتیک از طریق پخش سرمایه میان دارایی‌های متفاوت","تضمین بازدهی بالاتر از شاخص","حذف نوسان‌های کل بازار"],c:1,e:"تنوع‌بخشی می‌تواند ریسک مختص شرکت یا دارایی را کاهش دهد، اما ریسک سیستماتیک بازار را حذف نمی‌کند."},
+{q:"در یک شرکت سهامی، سهام عادی معمولاً نشان‌دهنده چیست؟",a:["طلبکار بودن دارنده از شرکت با نرخ سود ثابت","مالکیت بخشی از حقوق صاحبان سهام شرکت","تعهد شرکت به بازپرداخت اصل سرمایه در سررسید","حق دریافت سود تضمین‌شده"],c:1,e:"سهام عادی بیانگر سهمی از مالکیت شرکت است و سود آن تضمین‌شده نیست."}
+];
+let index=0,answers=Array(questions.length).fill(null),locked=false;
+const $=id=>document.getElementById(id),letters=["الف","ب","پ","ت"];
+function render(){locked=answers[index]!==null;$("counter").textContent="سؤال "+(index+1)+" از "+questions.length;$("answered").textContent=answers.filter(x=>x!==null).length+" پاسخ ثبت‌شده";$("bar").style.width=(index/questions.length*100)+"%";$("question").textContent=questions[index].q;$("options").innerHTML="";questions[index].a.forEach((v,i)=>{const b=document.createElement("button");b.type="button";b.className="option";b.innerHTML='<span class="letter">'+letters[i]+'</span><span></span>';b.querySelector("span:last-child").textContent=v;if(answers[index]!==null){b.disabled=true;if(i===questions[index].c)b.classList.add("correct");if(i===answers[index]&&i!==questions[index].c)b.classList.add("wrong")}else b.addEventListener("click",()=>choose(i));$("options").appendChild(b)});$("feedback").textContent=locked?questions[index].e:"یک گزینه را انتخاب کن؛ پاسخ و توضیح پس از انتخاب نمایش داده می‌شود.";$("next").disabled=!locked;$("next").textContent=index===questions.length-1?"مشاهده نتیجه":"سؤال بعدی ←"}
+function choose(i){if(locked)return;answers[index]=i;locked=true;render();$("feedback").textContent=(i===questions[index].c?"پاسخ درست است. ":"پاسخ انتخابی درست نیست. ")+questions[index].e}
+function finish(){const score=answers.reduce((n,a,i)=>n+(a===questions[i].c?1:0),0);$("quiz").style.display="none";$("result").style.display="block";$("score").textContent=score+" از "+questions.length;$("grade").textContent=score===5?"تسلط خوب در این نمونه":score>=3?"نیازمند مرور چند مبحث":"به مرور مفاهیم پایه نیاز داری";$("summary").textContent="به "+score+" سؤال از "+questions.length+" سؤال پاسخ درست دادی. این نتیجه فقط عملکرد در همین نمونه کوتاه را نشان می‌دهد.";$("bar").style.width="100%"}
+function reset() {index=0;answers=Array(questions.length).fill(null);$("quiz").style.display="block";$("result").style.display="none";render()}
+$("next").addEventListener("click",()=>{if(!locked)return;if(index===questions.length-1){finish();return}index++;render()});$("restart").addEventListener("click",reset);$("again").addEventListener("click",reset);render();
+</script></body></html>
