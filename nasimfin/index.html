@@ -3,198 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7faf9">
-  <meta name="description" content="نسیم؛ آزمون‌های تستی برای سنجش آمادگی و تمرین هدفمند.">
+  <meta name="theme-color" content="#f6faf8">
+  <meta name="description" content="نسیم سرمایه؛ آزمون‌های آمادگی گواهینامه‌های حرفه‌ای بازار سرمایه، تمرین تستی و بازخورد تشریحی.">
   <meta name="robots" content="index, follow">
-  <title>نسیم | آزمون بده، آماده‌تر شو</title>
+  <title>نسیم سرمایه | آزمون اصول بازار سرمایه</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <style>
-    :root{--green:#08b895;--green-dark:#079d81;--ink:#172b35;--muted:#71818a;--paper:#fff;--wash:#f4f8f7;--line:#e7efec;--navy:#263c60;--shadow:0 24px 70px rgba(29,66,61,.10)}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth;scroll-padding-top:90px}
-    body{margin:0;background:var(--paper);color:var(--ink);font-family:"Vazirmatn",Tahoma,sans-serif;-webkit-font-smoothing:antialiased}
-    a{color:inherit;text-decoration:none}
-    button{font:inherit}
-    .container{width:min(1120px,calc(100% - 48px));margin-inline:auto}
-    .topbar{height:82px;background:rgba(248,250,249,.92);border-bottom:1px solid rgba(30,70,62,.05);display:flex;align-items:center;position:sticky;top:0;z-index:20;backdrop-filter:blur(16px)}
-    .nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{display:inline-flex;align-items:center;gap:10px;font-weight:900;font-size:23px;letter-spacing:-1px}
-    .brand-mark{width:42px;height:42px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(145deg,#11c9a4,#078e9b);color:white;box-shadow:0 8px 18px #08b89535;font-size:23px}
-    .brand small{display:block;font-size:9px;letter-spacing:2px;color:#7a8a8b;font-weight:700;line-height:1;margin-top:1px;direction:ltr}
-    .navlinks{display:flex;align-items:center;gap:30px;color:#66767b;font-size:13px;font-weight:600}
-    .navlinks a{transition:color .2s}.navlinks a:hover{color:var(--green-dark)}
-    .nav-cta{padding:10px 18px;border:1px solid #bcebe0;border-radius:12px;color:var(--green-dark);font-size:12px;font-weight:700;transition:.2s}
-    .nav-cta:hover{background:#eafff8;transform:translateY(-2px)}
-    .hero{position:relative;overflow:hidden;padding:88px 0 96px;background:radial-gradient(ellipse at 82% 45%,#e9fbf5 0,rgba(233,251,245,0) 37%),linear-gradient(180deg,#fff 0%,#fbfdfc 100%)}
-    .hero:before{content:"";position:absolute;width:420px;height:420px;border:1px solid #e8f4ef;border-radius:50%;right:-230px;top:-210px;box-shadow:0 0 0 45px #f7fbf9,0 0 0 90px #fbfdfc}
-    .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:54px;position:relative}
-    .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid #d6f1e8;border-radius:999px;background:#f2fcf8;color:#078e77;font-size:12px;font-weight:700;margin-bottom:22px}
-    .eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px #08b8951c}
-    h1{font-size:clamp(34px,4.6vw,57px);line-height:1.55;letter-spacing:-1.6px;margin:0 0 18px;font-weight:900}
-    h1 em{font-style:normal;color:var(--green-dark);position:relative;white-space:nowrap}
-    h1 em:after{content:"";position:absolute;right:0;bottom:2px;width:100%;height:8px;background:#baf1df;z-index:-1;border-radius:20px}
-    .hero-copy{max-width:530px;color:#6b7b80;font-size:15px;line-height:2.35;margin:0 0 28px}
-    .exam-focus{display:block;margin:-9px 0 25px;padding:13px 16px;border:1px solid #bcecdf;border-right:4px solid var(--green);border-radius:12px;background:linear-gradient(100deg,#f1fcf8,#fff);color:#087f6c;font-size:14px;line-height:2;font-weight:800}.exam-focus strong{color:#056d5d;font-weight:900}
-    .actions{display:flex;flex-wrap:wrap;gap:12px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 21px;border-radius:12px;font-size:13px;font-weight:800;transition:transform .2s,box-shadow .2s,background .2s}
-    .btn:hover{transform:translateY(-3px)}
-    .btn-primary{background:var(--green);color:white;box-shadow:0 12px 24px #08b89535}
-    .btn-primary:hover{background:var(--green-dark);box-shadow:0 15px 28px #08b89545}
-    .btn-outline{border:1px solid #b9e8dc;color:#078f78;background:#fff}
-    .btn-outline:hover{background:#effcf7}
-    .hero-art{position:relative;min-height:370px;display:grid;place-items:center}
-    .art-glow{position:absolute;width:340px;height:270px;border-radius:50%;background:#d9f7ed;filter:blur(2px);transform:rotate(-12deg)}
-    .art-card{position:relative;width:min(100%,470px);padding:24px;border:1px solid #fff;background:rgba(255,255,255,.82);border-radius:28px;box-shadow:var(--shadow);transform:rotate(-2deg)}
-    .chart-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
-    .chart-title{font-weight:800;font-size:14px}.chart-sub{font-size:10px;color:#9aa8a9;margin-top:4px}
-    .chart-pill{background:#e9faf4;color:#079777;border-radius:8px;padding:6px 9px;font-size:10px;font-weight:700}
-    .chart{height:190px;display:flex;align-items:end;gap:15px;padding:14px 14px 0;border-radius:16px;background:linear-gradient(180deg,#f5fbf8,#fff)}
-    .bar-wrap{height:100%;flex:1;display:flex;align-items:end;justify-content:center;position:relative}
-    .bar{width:min(34px,75%);height:var(--h);border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#25d4ac,#0aa98e);box-shadow:0 5px 12px #08b89520;position:relative}
-    .bar:nth-child(odd){background:linear-gradient(180deg,#8bdcca,#45bda6)}
-    .bar-wrap span{position:absolute;bottom:-23px;font-size:9px;color:#9ba9aa}
-    .chart-foot{display:flex;align-items:center;gap:8px;margin-top:36px;font-size:11px;color:#75868a}
-    .chart-foot b{color:#079777}
-    .float-note{position:absolute;left:-4px;bottom:28px;background:#fff;border:1px solid #e8f2ee;padding:13px 16px;border-radius:15px;box-shadow:0 14px 35px #234d4012;font-size:11px;color:#687b7b;transform:rotate(4deg)}
-    .float-note strong{display:block;color:#078e77;font-size:17px}
-    .section{padding:76px 0}
-    .section-head{text-align:center;margin-bottom:30px}
-    .section-kicker{color:var(--green-dark);font-size:11px;font-weight:800;letter-spacing:1px}
-    h2{font-size:clamp(23px,3vw,31px);margin:8px 0 9px;font-weight:900;letter-spacing:-.7px}
-    .section-desc{margin:0;color:#829094;font-size:13px;line-height:2}
-    .faq{background:#fff}
-    .faq-list{max-width:880px;margin:34px auto 0;display:grid;gap:12px}
-    .faq-item{border:1px solid var(--line);border-radius:15px;background:#fff;overflow:hidden;transition:border-color .2s,box-shadow .2s}
-    .faq-item[open]{border-color:#b9eadc;box-shadow:0 12px 30px #1c80600b}
-    .faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:15px;padding:19px 21px;font-size:14px;font-weight:700;color:#42545b}
-    .faq-item summary::-webkit-details-marker{display:none}
-    .faq-item summary:before{content:"+";width:28px;height:28px;flex:none;display:grid;place-items:center;border-radius:9px;background:#edfaf5;color:var(--green-dark);font-size:20px;font-weight:500;transition:.2s}
-    .faq-item[open] summary:before{content:"−";background:var(--green);color:white}
-    .faq-answer{padding:0 64px 19px;color:#77868a;font-size:13px;line-height:2.2}
-    .telegram{padding:70px 0;background:linear-gradient(120deg,#08b28f,#04c4a0);color:white;position:relative;overflow:hidden}
-    .telegram:before,.telegram:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%;width:320px;height:320px;top:-180px;right:-80px}
-    .telegram:after{width:430px;height:430px;top:auto;right:auto;bottom:-330px;left:-90px}
-    .telegram-inner{position:relative;text-align:center;z-index:1}
-    .telegram-icon{width:44px;height:44px;margin:0 auto 15px;border:1px solid #ffffff55;border-radius:14px;display:grid;place-items:center;font-size:20px}
-    .telegram h2{margin:0 0 8px;font-size:clamp(21px,3vw,29px)}
-    .telegram p{margin:0 0 22px;color:#e3fff7;font-size:14px}
-    .telegram .btn{border:1px solid #ffffffa6;color:#fff;background:#078f7d22}
-    .telegram .btn:hover{background:#ffffff20}
-    footer{padding:50px 0 22px;background:#293f63;color:#e9f1f5}
-    .footer-card{display:grid;grid-template-columns:1.2fr 1fr auto;align-items:center;gap:28px;padding:28px 30px;border:1px solid #ffffff20;border-radius:20px;background:#ffffff08}
-    .footer-brand{font-weight:900;font-size:17px;display:flex;align-items:center;gap:10px}
-    .footer-brand .brand-mark{width:35px;height:35px;font-size:18px}
-    .footer-copy{font-size:11px;line-height:2.1;color:#c0ccda;margin-top:9px;max-width:400px}
-    .footer-links{display:flex;flex-direction:column;gap:10px;font-size:12px;color:#d0dbe4}
-    .footer-links a:hover{color:#62e1c2}
-    .social{display:flex;gap:9px;align-items:center;justify-content:flex-end}
-    .social a{width:40px;height:40px;display:grid;place-items:center;border-radius:12px;border:1px solid #ffffff35;font-size:17px;transition:.2s}
-    .social a:hover{background:#08b895;border-color:#08b895}
-    .copyright{text-align:center;color:#aab8ca;font-size:10px;padding-top:22px}
-    @media(max-width:800px){.hero{padding:58px 0 65px}.hero-grid{grid-template-columns:1fr;gap:25px}.hero-copy{max-width:650px}.hero-art{min-height:300px;grid-row:1}.art-card{max-width:420px}.float-note{left:5%;bottom:8px}.footer-card{grid-template-columns:1fr 1fr}.social{justify-content:flex-start}}
-    @media(max-width:560px){.container{width:min(100% - 32px,1120px)}.topbar{height:70px}.brand{font-size:20px}.brand-mark{width:37px;height:37px}.navlinks{gap:14px;font-size:11px}.nav-cta{display:none}.hero{padding:38px 0 52px}.hero-grid{gap:12px}.hero-art{min-height:255px}.art-card{padding:17px;border-radius:20px}.chart{height:145px;gap:9px}.art-glow{width:260px;height:210px}.float-note{font-size:9px;padding:9px 12px}.float-note strong{font-size:14px}h1{font-size:34px;line-height:1.6}.hero-copy{font-size:13px}.btn{padding:12px 15px;font-size:12px}.section{padding:57px 0}.faq-item summary{font-size:12px;padding:16px}.faq-answer{padding:0 58px 16px;font-size:12px}.telegram{padding:55px 0}.footer-card{grid-template-columns:1fr;gap:20px;padding:22px}.social{justify-content:flex-start}.footer-links{flex-direction:row;flex-wrap:wrap;gap:16px}}
-    /* Mobile layout refinements */
-    @media(max-width:800px){
-      .container{width:min(100% - 36px,680px)}
-      .hero-grid{grid-template-columns:minmax(0,1fr);gap:30px}
-      .hero-content{min-width:0}
-      .hero-art{grid-row:auto;min-height:280px;width:100%;max-width:520px;margin-inline:auto}
-      .hero-copy{max-width:none}
-      .footer-card{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-      .footer-card>div:first-child{grid-column:1/-1}
-    }
-    @media(max-width:600px){
-      html{scroll-padding-top:76px}
-      .container{width:calc(100% - 32px)}
-      .topbar{height:auto;min-height:66px;padding:10px 0}
-      .nav{gap:10px;flex-wrap:wrap}
-      .brand{font-size:19px;gap:7px;flex:none}
-      .brand-mark{width:35px;height:35px;border-radius:11px;font-size:19px}
-      .navlinks{gap:clamp(9px,3vw,16px);font-size:11px;flex:1;justify-content:flex-end;white-space:nowrap}
-      .nav-cta{display:none}
-      .hero{padding:34px 0 46px}
-      .hero-grid{gap:20px}
-      .eyebrow{font-size:11px;margin-bottom:14px}
-      h1{font-size:clamp(29px,8.5vw,37px);line-height:1.55;letter-spacing:-.8px;margin-bottom:13px}
-      h1 br{display:none}
-      .hero-copy{font-size:13px;line-height:2.15;margin-bottom:17px}
-      .exam-focus{font-size:12px;line-height:2.05;padding:11px 12px;margin:0 0 20px}
-      .actions{display:grid;grid-template-columns:1fr;gap:10px}
-      .btn{width:100%;min-height:46px;padding:12px 14px;font-size:12px}
-      .hero-art{min-height:230px;margin-top:3px}
-      .art-glow{width:min(75vw,270px);height:190px}
-      .art-card{width:100%;padding:16px;border-radius:19px;transform:none}
-      .chart-head{margin-bottom:13px}
-      .chart-title{font-size:13px}
-      .chart{height:125px;gap:8px;padding:10px 8px 0}
-      .bar{max-width:26px}
-      .chart-foot{font-size:10px;margin-top:29px;line-height:1.8}
-      .float-note{left:0;bottom:-13px;padding:8px 11px;font-size:9px}
-      .float-note strong{font-size:13px}
-      .section{padding:48px 0}
-      .section-head{margin-bottom:22px}
-      h2{font-size:23px}
-      .section-desc{font-size:12px}
-      .faq-list{margin-top:22px;gap:9px}
-      .faq-item{border-radius:12px}
-      .faq-item summary{gap:10px;padding:13px;font-size:12px;line-height:1.9}
-      .faq-item summary:before{width:25px;height:25px;font-size:17px}
-      .faq-answer{padding:0 48px 14px;font-size:12px;line-height:2.1}
-      .telegram{padding:46px 0}
-      .telegram h2{font-size:20px;line-height:1.9}
-      .telegram p{font-size:13px}
-      footer{padding:30px 0 16px}
-      .footer-card{grid-template-columns:1fr;gap:17px;padding:19px;border-radius:16px}
-      .footer-card>div:first-child{grid-column:auto}
-      .footer-copy{font-size:11px}
-      .footer-links{flex-direction:row;flex-wrap:wrap;gap:12px 18px;font-size:11px}
-      .social{justify-content:flex-start}
-      .copyright{font-size:9px;line-height:1.9}
-    }
-    @media(max-width:370px){
-      .container{width:calc(100% - 26px)}
-      .nav{gap:7px}
-      .brand{font-size:17px}
-      .brand-mark{width:31px;height:31px;font-size:17px}
-      .navlinks{font-size:10px;gap:8px}
-      .hero{padding-top:27px}
-      h1{font-size:29px}
-      .hero-art{min-height:210px}
-      .art-card{padding:13px}
-      .chart{height:112px;gap:5px}
-      .chart-pill{font-size:9px;padding:5px 7px}
-      .faq-item summary{font-size:11px}
-    }
+    :root{--green:#08b895;--green-dark:#087d6c;--ink:#172b35;--muted:#71818a;--paper:#fff;--wash:#f4f8f7;--line:#e4eeea;--navy:#263c60;--shadow:0 22px 65px rgba(29,66,61,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Vazirmatn",Tahoma,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.container{width:min(1120px,calc(100% - 44px));margin-inline:auto}
+    .topbar{height:78px;background:rgba(248,250,249,.93);border-bottom:1px solid rgba(30,70,62,.06);display:flex;align-items:center;position:sticky;top:0;z-index:20;backdrop-filter:blur(16px)}.nav{display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:inline-flex;align-items:center;gap:10px;font-weight:900;font-size:22px;letter-spacing:-.7px;flex:none}.brand-mark{width:41px;height:41px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(145deg,#11c9a4,#078e9b);color:white;box-shadow:0 8px 18px #08b89535;font-size:22px}.brand small{display:block;font-size:9px;letter-spacing:2px;color:#7a8a8b;font-weight:700;line-height:1;margin-top:1px;direction:ltr}.navlinks{display:flex;align-items:center;gap:25px;color:#66767b;font-size:12px;font-weight:700}.navlinks a{transition:color .2s}.navlinks a:hover{color:var(--green-dark)}.nav-cta{padding:10px 16px;border:1px solid #bcebe0;border-radius:12px;color:var(--green-dark);font-size:12px;font-weight:800;white-space:nowrap}
+    .hero{position:relative;overflow:hidden;padding:78px 0 80px;background:radial-gradient(ellipse at 82% 45%,#e9fbf5 0,rgba(233,251,245,0) 37%),linear-gradient(180deg,#fff 0%,#fbfdfc 100%)}.hero:before{content:"";position:absolute;width:420px;height:420px;border:1px solid #e8f4ef;border-radius:50%;right:-230px;top:-210px;box-shadow:0 0 0 45px #f7fbf9,0 0 0 90px #fbfdfc}.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:50px;position:relative}.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid #d6f1e8;border-radius:999px;background:#f2fcf8;color:#078e77;font-size:11px;font-weight:800;margin-bottom:19px}.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px #08b8951c}h1{font-size:clamp(34px,4.4vw,55px);line-height:1.55;letter-spacing:-1.5px;margin:0 0 15px;font-weight:900}h1 em{font-style:normal;color:var(--green-dark);white-space:nowrap;position:relative}h1 em:after{content:"";position:absolute;right:0;bottom:2px;width:100%;height:8px;background:#baf1df;z-index:-1;border-radius:20px}.hero-copy{max-width:560px;color:#6b7b80;font-size:14px;line-height:2.35;margin:0 0 22px}.hero-highlight{display:flex;align-items:flex-start;gap:12px;margin:0 0 23px;padding:14px 16px;border:1px solid #bcecdf;border-right:4px solid var(--green);border-radius:13px;background:linear-gradient(100deg,#f1fcf8,#fff);color:#087f6c;font-size:12px;line-height:2.05}.hero-highlight strong{display:block;color:#056d5d;font-size:14px}.check{flex:none;width:24px;height:24px;border-radius:8px;background:#d9f7ed;display:grid;place-items:center;font-weight:900}.actions{display:flex;flex-wrap:wrap;gap:11px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:12px;font-size:12px;font-weight:900;transition:transform .2s,box-shadow .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--green);color:white;box-shadow:0 12px 24px #08b89535}.btn-primary:hover{background:var(--green-dark);box-shadow:0 15px 28px #08b89545}.btn-outline{border:1px solid #b9e8dc;color:#078f78;background:#fff}.hero-art{position:relative;min-height:345px;display:grid;place-items:center}.art-glow{position:absolute;width:330px;height:270px;border-radius:50%;background:#d9f7ed;filter:blur(2px);transform:rotate(-12deg)}.art-card{position:relative;width:min(100%,460px);padding:24px;border:1px solid #fff;background:rgba(255,255,255,.86);border-radius:26px;box-shadow:var(--shadow);transform:rotate(-1.5deg)}.card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}.chart-title{font-weight:900;font-size:14px}.chart-sub{font-size:10px;color:#9aa8a9;margin-top:4px}.chart-pill{background:#e9faf4;color:#079777;border-radius:8px;padding:6px 9px;font-size:10px;font-weight:800}.progress-list{display:grid;gap:13px}.progress-row{display:grid;grid-template-columns:85px 1fr 38px;align-items:center;gap:10px;font-size:10px;color:#75868a}.track{height:8px;border-radius:20px;background:#edf4f1;overflow:hidden}.track span{display:block;height:100%;width:var(--w);border-radius:20px;background:linear-gradient(90deg,#8bdcca,#08b895)}.art-foot{display:flex;align-items:center;gap:8px;margin-top:22px;padding-top:16px;border-top:1px solid #eef3f1;font-size:10px;color:#75868a}.art-foot b{color:#079777;font-size:15px}.float-note{position:absolute;left:-4px;bottom:16px;background:#fff;border:1px solid #e8f2ee;padding:12px 15px;border-radius:14px;box-shadow:0 14px 35px #234d4012;font-size:10px;color:#687b7b;transform:rotate(3deg)}.float-note strong{display:block;color:#078e77;font-size:15px}
+    .stats{position:relative;margin-top:-22px;z-index:2}.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border:1px solid var(--line);border-radius:17px;box-shadow:0 14px 40px #193c3510;overflow:hidden}.stat{padding:19px;text-align:center}.stat+.stat{border-right:1px solid var(--line)}.stat strong{display:block;font-size:23px;color:var(--green-dark);font-weight:900}.stat span{font-size:11px;color:#829094}
+    .section{padding:76px 0}.section.soft{background:var(--wash)}.section-head{text-align:center;margin:0 auto 34px;max-width:700px}.section-kicker{color:var(--green-dark);font-size:10px;font-weight:900;letter-spacing:.8px}.section-head h2{font-size:clamp(23px,3vw,31px);margin:8px 0;font-weight:900;letter-spacing:-.7px}.section-desc{margin:0;color:#829094;font-size:12px;line-height:2.1}
+    .exam-card{max-width:920px;margin:0 auto;border:1px solid #cceee4;border-radius:22px;background:linear-gradient(110deg,#f1fcf8,#fff 70%);padding:28px;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center;box-shadow:0 18px 45px #1c80600b}.exam-label{display:inline-flex;align-items:center;gap:7px;color:#078e77;font-size:10px;font-weight:900;background:#e1f8ef;padding:6px 10px;border-radius:50px}.exam-card h3{margin:11px 0 7px;font-size:22px;font-weight:900}.exam-card p{margin:0;color:#71818a;font-size:12px;line-height:2.1;max-width:650px}.exam-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}.meta-chip{padding:7px 10px;border:1px solid #e1efea;border-radius:9px;background:#fff;color:#5f7478;font-size:10px;font-weight:700}.exam-actions{display:grid;gap:9px;min-width:175px}.app-status{font-size:10px;color:#9a7741;text-align:center;line-height:1.8}.launch-note{max-width:920px;margin:14px auto 0;color:#8b9695;font-size:10px;line-height:2;text-align:center}
+    .cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.cert-card{min-height:144px;border:1px solid var(--line);border-radius:16px;padding:18px;background:#fff;display:flex;flex-direction:column;justify-content:space-between;transition:.2s}.cert-card.active{border-color:#bcecdf;box-shadow:0 10px 30px #08b89512}.cert-card:hover{transform:translateY(-3px);border-color:#bcecdf}.cert-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.cert-index{font-size:10px;color:#9aa7a4;font-weight:900}.cert-state{font-size:9px;border-radius:30px;padding:5px 8px;background:#f1f4f3;color:#7d8a87;font-weight:800}.cert-state.live{background:#e6f9f1;color:#07866f}.cert-card h3{font-size:13px;line-height:1.9;margin:14px 0 6px;font-weight:800}.cert-card a{font-size:10px;color:#078f78;font-weight:800;display:inline-flex;align-items:center;gap:5px}
+    .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{padding:22px;border:1px solid var(--line);border-radius:16px;background:#fff}.feature-icon{width:39px;height:39px;display:grid;place-items:center;background:#eafaf4;color:#078f78;border-radius:12px;font-size:18px;font-weight:900}.feature h3{font-size:14px;margin:14px 0 7px}.feature p{font-size:11px;line-height:2.1;color:#7b898d;margin:0}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;counter-reset:step}.step{padding:20px;border:1px solid var(--line);border-radius:15px;background:#fff;position:relative}.step:before{counter-increment:step;content:"0" counter(step);display:block;color:var(--green-dark);font-weight:900;font-size:18px;direction:ltr;text-align:right}.step h3{font-size:12px;margin:10px 0 5px}.step p{font-size:10px;color:#7b898d;line-height:2;margin:0}
+    .faq-list{max-width:880px;margin:0 auto;display:grid;gap:10px}.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;transition:border-color .2s,box-shadow .2s}.faq-item[open]{border-color:#b9eadc;box-shadow:0 12px 30px #1c80600b}.faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:13px;padding:17px 19px;font-size:12px;font-weight:800;color:#42545b}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary:before{content:"+";width:26px;height:26px;flex:none;display:grid;place-items:center;border-radius:8px;background:#edfaf5;color:var(--green-dark);font-size:18px;font-weight:500;transition:.2s}.faq-item[open] summary:before{content:"−";background:var(--green);color:white}.faq-answer{padding:0 58px 17px;color:#77868a;font-size:11px;line-height:2.2}
+    .telegram{padding:61px 0;background:linear-gradient(120deg,#08b28f,#04c4a0);color:white;position:relative;overflow:hidden}.telegram:before,.telegram:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%;width:320px;height:320px;top:-180px;right:-80px}.telegram:after{width:430px;height:430px;top:auto;right:auto;bottom:-330px;left:-90px}.telegram-inner{position:relative;text-align:center;z-index:1}.telegram-icon{width:43px;height:43px;margin:0 auto 14px;border:1px solid #ffffff55;border-radius:13px;display:grid;place-items:center;font-size:19px}.telegram h2{margin:0 0 8px;font-size:clamp(20px,3vw,27px)}.telegram p{margin:0 0 20px;color:#e3fff7;font-size:12px}.telegram .btn{border:1px solid #ffffffa6;color:#fff;background:#078f7d22}.telegram .btn:hover{background:#ffffff20}
+    footer{padding:42px 0 20px;background:#293f63;color:#e9f1f5}.footer-card{display:grid;grid-template-columns:1.2fr 1fr auto;align-items:center;gap:25px;padding:25px 28px;border:1px solid #ffffff20;border-radius:19px;background:#ffffff08}.footer-brand{font-weight:900;font-size:16px;display:flex;align-items:center;gap:10px}.footer-brand .brand-mark{width:34px;height:34px;font-size:17px}.footer-copy{font-size:10px;line-height:2.1;color:#c0ccda;margin-top:8px;max-width:410px}.footer-links{display:flex;flex-direction:column;gap:9px;font-size:11px;color:#d0dbe4}.footer-links a:hover{color:#62e1c2}.social{display:flex;gap:8px;align-items:center;justify-content:flex-end}.social a{width:38px;height:38px;display:grid;place-items:center;border-radius:11px;border:1px solid #ffffff35;font-size:15px;transition:.2s}.social a:hover{background:#08b895;border-color:#08b895}.copyright{text-align:center;color:#aab8ca;font-size:9px;padding-top:20px}
+    @media(max-width:850px){.hero{padding:58px 0 66px}.hero-grid{grid-template-columns:1fr;gap:22px}.hero-art{min-height:300px;grid-row:1}.art-card{max-width:440px}.cert-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.footer-card{grid-template-columns:1fr 1fr}.footer-card>div:first-child{grid-column:1/-1}.social{justify-content:flex-start}}
+    @media(max-width:590px){html{scroll-padding-top:74px}.container{width:calc(100% - 32px)}.topbar{height:auto;min-height:66px;padding:9px 0}.nav{gap:9px;flex-wrap:wrap}.brand{font-size:19px;gap:7px}.brand-mark{width:35px;height:35px;border-radius:11px;font-size:19px}.navlinks{gap:clamp(9px,2.7vw,15px);font-size:10px;flex:1;justify-content:flex-end;white-space:nowrap}.nav-cta{display:none}.hero{padding:34px 0 46px}.hero-grid{gap:18px}.eyebrow{font-size:10px;margin-bottom:13px}h1{font-size:clamp(29px,8.2vw,36px);line-height:1.6;letter-spacing:-.7px;margin-bottom:11px}.hero-copy{font-size:12px;line-height:2.2;margin-bottom:15px}.hero-highlight{font-size:11px;padding:11px 12px;margin-bottom:17px}.hero-highlight strong{font-size:12px}.actions{display:grid;grid-template-columns:1fr;gap:9px}.btn{width:100%;min-height:45px;padding:11px 14px;font-size:11px}.hero-art{min-height:235px;margin-top:3px}.art-glow{width:min(75vw,270px);height:190px}.art-card{width:100%;padding:16px;border-radius:19px;transform:none}.progress-list{gap:10px}.progress-row{grid-template-columns:72px 1fr 28px;font-size:9px;gap:7px}.float-note{left:0;bottom:-11px;padding:8px 10px;font-size:9px}.float-note strong{font-size:12px}.stats{margin-top:-10px}.stat{padding:13px 5px}.stat strong{font-size:19px}.stat span{font-size:9px}.section{padding:53px 0}.section-head{margin-bottom:24px} .section-head h2{font-size:23px}.section-desc{font-size:11px}.exam-card{grid-template-columns:1fr;padding:20px;border-radius:17px;gap:17px}.exam-card h3{font-size:18px}.exam-card p{font-size:11px}.exam-actions{min-width:0}.app-status{text-align:right}.cert-grid{grid-template-columns:1fr 1fr;gap:9px}.cert-card{min-height:135px;padding:13px;border-radius:13px}.cert-card h3{font-size:11px;line-height:1.8}.cert-state{font-size:8px}.cert-card a{font-size:9px}.feature-grid{grid-template-columns:1fr;gap:9px}.feature{padding:17px}.feature h3{font-size:13px;margin:10px 0 5px}.feature p{font-size:10px}.steps{grid-template-columns:1fr 1fr;gap:8px}.step{padding:14px}.step h3{font-size:11px}.step p{font-size:9px}.faq-list{gap:8px}.faq-item summary{gap:9px;padding:13px;font-size:11px;line-height:1.9}.faq-answer{padding:0 48px 14px;font-size:10px}.telegram{padding:45px 0}.telegram h2{font-size:19px;line-height:1.9}.telegram p{font-size:11px}footer{padding:28px 0 15px}.footer-card{grid-template-columns:1fr;gap:16px;padding:18px;border-radius:15px}.footer-card>div:first-child{grid-column:auto}.footer-copy{font-size:10px}.footer-links{flex-direction:row;flex-wrap:wrap;gap:11px 16px;font-size:10px}.social{justify-content:flex-start}.copyright{font-size:8px;line-height:1.9}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-
-    /* Exam catalog */
-    .exam-catalog{padding:78px 0;background:linear-gradient(180deg,#f5fbf8,#fff)}
-    .exam-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:980px;margin:34px auto 0}
-    .exam-card{position:relative;display:flex;align-items:flex-start;gap:15px;padding:20px;border:1px solid var(--line);border-radius:17px;background:#fff;box-shadow:0 8px 24px #214f4010;min-width:0}
-    .exam-card.active{border:1.5px solid #8cddc7;background:linear-gradient(120deg,#f0fcf7,#fff);box-shadow:0 14px 35px #08b89518}
-    .exam-number{width:38px;height:38px;flex:none;display:grid;place-items:center;border-radius:12px;background:#eaf9f3;color:#078e77;font-weight:900}
-    .exam-card h3{margin:0 0 5px;font-size:14px;font-weight:900}
-    .exam-card p{margin:0;color:#7a898c;font-size:11px;line-height:2}
-    .exam-status{display:inline-flex;margin-top:10px;padding:4px 9px;border-radius:999px;background:#eef2f1;color:#73817f;font-size:10px;font-weight:800}
-    .active .exam-status{background:#dff8ee;color:#07856f}
-    .exam-card .card-link{display:inline-flex;margin-top:12px;color:#078e77;font-size:12px;font-weight:900}
-    .exam-card.disabled{opacity:.76;background:#fbfcfc}
-    .catalog-note{max-width:980px;margin:18px auto 0;color:#84918f;font-size:11px;line-height:2}
-    @media(max-width:650px){.exam-grid{grid-template-columns:1fr;gap:10px}.exam-card{padding:16px}.exam-catalog{padding:55px 0}}
-
   </style>
 </head>
 <body>
   <header class="topbar">
     <div class="container nav">
-      <a class="brand" href="#home" aria-label="نسیم، صفحه اصلی"><span class="brand-mark">ن</span><span>نسیم<small>NASIM</small></span></a>
+      <a class="brand" href="#home" aria-label="نسیم سرمایه، صفحه اصلی"><span class="brand-mark">ن</span><span>نسیم سرمایه<small>NASIMFIN</small></span></a>
       <nav class="navlinks" aria-label="منوی اصلی">
-        <a href="#home">صفحه اصلی</a>
-        <a href="#exams">آزمون‌ها</a>
-        <a href="#faq">سوالات متداول</a>
-        <a href="#contact">ارتباط با ما</a>
+        <a href="#exam">آزمون فعال</a>
+        <a href="#certificates">گواهینامه‌ها</a>
+        <a href="#how">نحوه شرکت</a>
+        <a href="#faq">سؤالات متداول</a>
       </nav>
       <a class="nav-cta" href="https://t.me/vanasim_ir" target="_blank" rel="noopener">کانال تلگرام ↗</a>
     </div>
@@ -204,78 +47,162 @@
     <section class="hero" id="home">
       <div class="container hero-grid">
         <div class="hero-content">
-          <div class="eyebrow"><i></i> تمرین هدفمند، آمادگی بیشتر</div>
-          <h1>از خرید کتاب‌های تست‌زنی<br><em>بی‌نیاز شو!</em></h1>
-          <p class="hero-copy">فقط خواندن پاسخ‌ها کافی نیست؛ خودت را با آزمون‌های نسیم بسنج. سوالات را حل کن، پاسخ‌هایت را بررسی کن و قبل از آزمون اصلی، نقاط قوت و ضعف خودت را بهتر بشناس.</p>
-          <div class="exam-focus"><strong>آزمون اصول بازار سرمایه</strong><br>اولین گام برای ورود حرفه‌ای به بازار سرمایه؛ فعلاً این آزمون در نسیم فعال است و شش عنوان دیگر به‌زودی اضافه می‌شوند.</div>
+          <div class="eyebrow"><i></i> تمرین هدفمند برای گواهینامه‌های بازار سرمایه</div>
+          <h1>برای آزمون آماده شو؛<br><em>با حل سؤال، نه حدس.</em></h1>
+          <p class="hero-copy">نسیم سرمایه فضایی برای تمرین تستی و سنجش آمادگی داوطلبان گواهینامه‌های حرفه‌ای بازار سرمایه است. سؤال‌ها را پاسخ بده، نتیجه را ببین و مباحثی را که به مرور بیشتری نیاز دارند شناسایی کن.</p>
+          <div class="hero-highlight"><span class="check">✓</span><span><strong>تمرکز فعلی: آزمون اصول بازار سرمایه</strong>نسخه نخست آزمون، ۷ مبحث را پوشش می‌دهد و پاسخ تشریحی سؤال‌ها پس از ثبت نهایی در دسترس خواهد بود.</span></div>
           <div class="actions">
-            <a class="btn btn-primary" href="#exams">ورود به آزمون اصول بازار سرمایه <span>←</span></a>
-            <a class="btn btn-outline" href="https://t.me/vanasim_ir" target="_blank" rel="noopener">عضویت در کانال تلگرام <span>↗</span></a>
+            <a class="btn btn-primary" href="#exam">مشاهده آزمون اصول بازار سرمایه <span>←</span></a>
+            <a class="btn btn-outline" href="#certificates">دیدن همه گواهینامه‌ها</a>
           </div>
         </div>
-        <div class="hero-art" aria-label="تصویر نمودار پیشرفت در آزمون‌ها">
+        <div class="hero-art" aria-label="نمایی از مسیر تمرین و سنجش">
           <div class="art-glow"></div>
           <div class="art-card">
-            <div class="chart-head"><div><div class="chart-title">مسیر پیشرفت تو</div><div class="chart-sub">هر تمرین، یک قدم جلوتر</div></div><span class="chart-pill">آزمون نسیم</span></div>
-            <div class="chart">
-              <div class="bar-wrap"><div class="bar" style="--h:35%"></div><span>۱</span></div>
-              <div class="bar-wrap"><div class="bar" style="--h:52%"></div><span>۲</span></div>
-              <div class="bar-wrap"><div class="bar" style="--h:44%"></div><span>۳</span></div>
-              <div class="bar-wrap"><div class="bar" style="--h:68%"></div><span>۴</span></div>
-              <div class="bar-wrap"><div class="bar" style="--h:61%"></div><span>۵</span></div>
-              <div class="bar-wrap"><div class="bar" style="--h:88%"></div><span>۶</span></div>
+            <div class="card-top"><div><div class="chart-title">مسیر آمادگی</div><div class="chart-sub">از سنجش تا مرور هدفمند</div></div><span class="chart-pill">آزمون نسیم</span></div>
+            <div class="progress-list">
+              <div class="progress-row"><span>صورت‌های مالی</span><div class="track"><span style="--w:82%"></span></div><b>۰۱</b></div>
+              <div class="progress-row"><span>بازارها و ابزارها</span><div class="track"><span style="--w:69%"></span></div><b>۰۲</b></div>
+              <div class="progress-row"><span>امور مالی شرکتی</span><div class="track"><span style="--w:76%"></span></div><b>۰۳</b></div>
+              <div class="progress-row"><span>اقتصاد</span><div class="track"><span style="--w:58%"></span></div><b>۰۴</b></div>
+              <div class="progress-row"><span>روش‌های کمی</span><div class="track"><span style="--w:72%"></span></div><b>۰۵</b></div>
+              <div class="progress-row"><span>بازار اسلامی و مقررات</span><div class="track"><span style="--w:88%"></span></div><b>۰۶</b></div>
             </div>
-            <div class="chart-foot"><b>↗</b> با تمرین و تحلیل، مسیرت را دقیق‌تر بشناس</div>
+            <div class="art-foot"><b>↗</b> نتیجه آزمون را به برنامه مرور تبدیل کن</div>
           </div>
-          <div class="float-note">قدم‌به‌قدم تا تسلط<strong>ادامه بده!</strong></div>
+          <div class="float-note">تمرین کن، بررسی کن<strong>دقیق‌تر آماده شو</strong></div>
         </div>
       </div>
     </section>
 
+    <div class="container stats" aria-label="خلاصه آزمون فعلی">
+      <div class="stats-grid">
+        <div class="stat"><strong>۷</strong><span>مبحث تخصصی</span></div>
+        <div class="stat"><strong>۱۳۷</strong><span>سؤال آماده در نسخه نخست</span></div>
+        <div class="stat"><strong>۱۸۰</strong><span>دقیقه زمان هدف آزمون</span></div>
+      </div>
+    </div>
 
-    <section class="section exam-catalog" id="exams">
+    <section class="section" id="exam">
       <div class="container">
         <div class="section-head">
-          <span class="section-kicker">مسیر گواهینامه‌های حرفه‌ای</span>
-          <h2>آزمون‌های بازار سرمایه</h2>
-          <p class="section-desc">از آزمون پایه شروع کن و مسیر تخصصی خودت را مرحله‌به‌مرحله ادامه بده.</p>
+          <span class="section-kicker">آزمون منتخب نسیم</span>
+          <h2>آزمون اصول بازار سرمایه</h2>
+          <p class="section-desc">در حال حاضر تمرکز نسیم روی همین آزمون است؛ سایر آزمون‌ها به‌تدریج اضافه خواهند شد.</p>
         </div>
-        <div class="exam-grid">
-          <article class="exam-card active">
-            <span class="exam-number">۰۱</span>
-            <div><h3>گواهینامه اصول بازار سرمایه</h3><p>مفاهیم پایه بازار سرمایه، ابزارها، نهادها و مقررات؛ نقطه شروع مسیر گواهینامه‌های حرفه‌ای.</p><span class="exam-status">● فعال</span><br><a class="card-link" href="./osool/">ورود و شروع آزمون ←</a></div>
+        <div class="exam-card">
+          <div>
+            <span class="exam-label">● آزمون فعال در مسیر راه‌اندازی</span>
+            <h3>شبیه‌ساز آزمون گواهینامه اصول بازار سرمایه</h3>
+            <p>مجموعه سؤال‌ها در هفت مبحث تنظیم شده است. در نسخه‌ای که اکنون آماده شده، ۱۳۷ سؤال چهارگزینه‌ای قابل استفاده وارد فرم می‌شوند. سه سؤال به‌دلیل نقص تصویر یا گزینه در فایل منبع، تا زمان تکمیل در نمره‌دهی قرار نمی‌گیرند.</p>
+            <div class="exam-meta">
+              <span class="meta-chip">۷ مبحث</span>
+              <span class="meta-chip">۱۳۷ سؤال قابل استفاده</span>
+              <span class="meta-chip">هر سؤال: ۱ امتیاز</span>
+              <span class="meta-chip">زمان هدف: ۱۸۰ دقیقه</span>
+              <span class="meta-chip">بازخورد تشریحی پس از ارسال</span>
+            </div>
+          </div>
+          <div class="exam-actions">
+            <a class="btn btn-primary" href="#start-exam" id="startExamButton">ثبت‌نام و ورود به آزمون <span>←</span></a>
+            <span class="app-status" id="appStatus">اتصال صفحه ورود پس از انتشار Web App تکمیل می‌شود.</span>
+          </div>
+        </div>
+        <p class="launch-note" id="start-exam">زمان شروع ثبت و پس از ارسال بررسی می‌شود؛ Google Forms تایمر اجباری یا ارسال خودکار در پایان ۱۸۰ دقیقه ندارد.</p>
+      </div>
+    </section>
+
+    <section class="section soft" id="certificates">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">مسیرهای گواهینامه‌ای</span>
+          <h2>آزمون‌های نسیم</h2>
+          <p class="section-desc">فهرست گواهینامه‌های حرفه‌ای بازار سرمایه؛ در حال حاضر آزمون اصول بازار سرمایه در اولویت توسعه قرار دارد.</p>
+        </div>
+        <div class="cert-grid">
+          <article class="cert-card active">
+            <div class="cert-top"><span class="cert-index">۰۱</span><span class="cert-state live">آزمون منتخب</span></div>
+            <h3>گواهینامه اصول بازار سرمایه</h3>
+            <a href="#exam">مشاهده آزمون <span>←</span></a>
           </article>
-          <article class="exam-card disabled" aria-disabled="true"><span class="exam-number">۰۲</span><div><h3>گواهینامه تحلیلگری بازار سرمایه</h3><p>برای توسعه مهارت تحلیل و ارزیابی ابزارها و فرصت‌های سرمایه‌گذاری.</p><span class="exam-status">به‌زودی</span></div></article>
-          <article class="exam-card disabled" aria-disabled="true"><span class="exam-number">۰۳</span><div><h3>گواهینامه معامله‌گری بازار سرمایه</h3><p>مباحث تخصصی معاملات و سازوکار فعالیت در بازارهای مالی.</p><span class="exam-status">به‌زودی</span></div></article>
-          <article class="exam-card disabled" aria-disabled="true"><span class="exam-number">۰۴</span><div><h3>گواهینامه مدیریت سبد اوراق بهادار</h3><p>مفاهیم تشکیل، مدیریت و ارزیابی سبد سرمایه‌گذاری.</p><span class="exam-status">به‌زودی</span></div></article>
-          <article class="exam-card disabled" aria-disabled="true"><span class="exam-number">۰۵</span><div><h3>گواهینامه کارشناسی عرضه و پذیرش</h3><p>فرآیندها و الزامات عرضه و پذیرش اوراق بهادار در بازار سرمایه.</p><span class="exam-status">به‌زودی</span></div></article>
-          <article class="exam-card disabled" aria-disabled="true"><span class="exam-number">۰۶</span><div><h3>گواهینامه مدیریت نهادهای بازار سرمایه</h3><p>دانش موردنیاز برای شناخت و مدیریت نهادهای فعال در بازار سرمایه.</p><span class="exam-status">به‌زودی</span></div></article>
-          <article class="exam-card disabled" aria-disabled="true"><span class="exam-number">۰۷</span><div><h3>گواهینامه ارزشیابی اوراق بهادار</h3><p>مبانی ارزش‌گذاری و ارزیابی اوراق بهادار و دارایی‌های مالی.</p><span class="exam-status">به‌زودی</span></div></article>
+          <article class="cert-card">
+            <div class="cert-top"><span class="cert-index">۰۲</span><span class="cert-state">به‌زودی</span></div>
+            <h3>گواهینامه تحلیلگری بازار سرمایه</h3>
+            <a href="https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D9%88%D8%A8-%DA%AF%D8%B1%D8%AF%DB%8C-196/27359-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%DA%AF%D9%88%D8%A7%D9%87%DB%8C%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7%DB%8C-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87#h2-2" target="_blank" rel="noopener">اطلاعات گواهینامه ↗</a>
+          </article>
+          <article class="cert-card">
+            <div class="cert-top"><span class="cert-index">۰۳</span><span class="cert-state">به‌زودی</span></div>
+            <h3>گواهینامه معامله‌گری بازار سرمایه</h3>
+            <a href="https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D9%88%D8%A8-%DA%AF%D8%B1%D8%AF%DB%8C-196/27359-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%DA%AF%D9%88%D8%A7%D9%87%DB%8C%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7%DB%8C-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87#h2-3" target="_blank" rel="noopener">اطلاعات گواهینامه ↗</a>
+          </article>
+          <article class="cert-card">
+            <div class="cert-top"><span class="cert-index">۰۴</span><span class="cert-state">به‌زودی</span></div>
+            <h3>گواهینامه مدیریت سبد اوراق بهادار</h3>
+            <a href="https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D9%88%D8%A8-%DA%AF%D8%B1%D8%AF%DB%8C-196/27359-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%DA%AF%D9%88%D8%A7%D9%87%DB%8C%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7%DB%8C-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87#h2-4" target="_blank" rel="noopener">اطلاعات گواهینامه ↗</a>
+          </article>
+          <article class="cert-card">
+            <div class="cert-top"><span class="cert-index">۰۵</span><span class="cert-state">به‌زودی</span></div>
+            <h3>گواهینامه کارشناسی عرضه و پذیرش</h3>
+            <a href="https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D9%88%D8%A8-%DA%AF%D8%B1%D8%AF%DB%8C-196/27359-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%DA%AF%D9%88%D8%A7%D9%87%DB%8C%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7%DB%8C-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87#h2-5" target="_blank" rel="noopener">اطلاعات گواهینامه ↗</a>
+          </article>
+          <article class="cert-card">
+            <div class="cert-top"><span class="cert-index">۰۶</span><span class="cert-state">به‌زودی</span></div>
+            <h3>گواهینامه مدیریت نهادهای بازار سرمایه</h3>
+            <a href="https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D9%88%D8%A8-%DA%AF%D8%B1%D8%AF%DB%8C-196/27359-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%DA%AF%D9%88%D8%A7%D9%87%DB%8C%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7%DB%8C-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%D9%8A%D9%87#h2-6" target="_blank" rel="noopener">اطلاعات گواهینامه ↗</a>
+          </article>
+          <article class="cert-card">
+            <div class="cert-top"><span class="cert-index">۰۷</span><span class="cert-state">به‌زودی</span></div>
+            <h3>گواهینامه ارزشیابی اوراق بهادار</h3>
+            <a href="https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D9%88%D8%A8-%DA%AF%D8%B1%D8%AF%DB%8C-196/27359-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%DA%AF%D9%88%D8%A7%D9%87%DB%8C%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7%DB%8C-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%D9%8A%D9%87#h2-7" target="_blank" rel="noopener">اطلاعات گواهینامه ↗</a>
+          </article>
         </div>
-        <p class="catalog-note">وضعیت «فعال» در این صفحه به معنی در دسترس بودن آزمون تمرینی نسیم است و به‌منزله ثبت‌نام یا صدور گواهینامه رسمی سازمان بورس نیست.</p>
       </div>
     </section>
 
-    <section class="section faq" id="faq">
+    <section class="section" id="features">
       <div class="container">
         <div class="section-head">
-          <span class="section-kicker">پاسخ پرسش‌هایت اینجاست</span>
-          <h2>سوالات متداول <span style="color:var(--green)">/</span></h2>
-          <p class="section-desc">پیش از شروع، پاسخ چند سوال رایج را بخوان.</p>
+          <span class="section-kicker">از پاسخ‌دادن تا یادگیری</span>
+          <h2>آزمون فقط نمره نیست</h2>
+          <p class="section-desc">هدف، پیدا کردن فاصله بین دانسته‌های فعلی و سطح آمادگی موردنیاز است.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature"><span class="feature-icon">✓</span><h3>سنجش ساختارمند</h3><p>سؤال‌ها بر اساس هفت مبحث مرتب شده‌اند تا عملکرد در حوزه‌های مختلف قابل بررسی باشد.</p></article>
+          <article class="feature"><span class="feature-icon">≋</span><h3>پاسخ تشریحی</h3><p>پس از ارسال، توضیح پاسخ‌ها نمایش داده می‌شود تا صرفاً به دانستن گزینه صحیح اکتفا نکنی.</p></article>
+          <article class="feature"><span class="feature-icon">↗</span><h3>مرور هدفمند</h3><p>با بررسی پاسخ‌های نادرست، مباحثی را که به تمرین بیشتر نیاز دارند مشخص کن.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft" id="how">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">مسیر شرکت در آزمون</span>
+          <h2>چهار گام تا شروع</h2>
+          <p class="section-desc">ورود از صفحه نسیم انجام می‌شود و پاسخ‌های آزمون در Google Forms ثبت خواهند شد.</p>
+        </div>
+        <div class="steps">
+          <article class="step"><h3>ثبت اطلاعات</h3><p>نام و شماره همراه را در صفحه ورود ثبت کن.</p></article>
+          <article class="step"><h3>تأیید کد</h3><p>کد تخفیف را وارد کن تا مجوز ورود بررسی شود.</p></article>
+          <article class="step"><h3>پاسخ به سؤال‌ها</h3><p>فرم آزمون را تکمیل کن و پاسخ‌ها را ارسال کن.</p></article>
+          <article class="step"><h3>مشاهده نتیجه</h3><p>نمره و بازخورد تشریحی را پس از ارسال ببین.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">پیش از شروع</span>
+          <h2>سؤالات متداول</h2>
+          <p class="section-desc">اطلاعات کاربردی درباره نسخه فعلی آزمون.</p>
         </div>
         <div class="faq-list">
-          <details class="faq-item">
-            <summary>آزمون برای چه کسانی مناسب است؟</summary>
-            <div class="faq-answer">برای داوطلبانی که می‌خواهند به‌جای مطالعه‌ی صرف، آموخته‌هایشان را با پاسخ‌دادن به سوالات تستی بسنجند و برای آزمون اصلی آماده‌تر شوند.</div>
-          </details>
-          <details class="faq-item">
-            <summary>در حال حاضر چند آزمون در دسترس است؟</summary>
-            <div class="faq-answer">از میان هفت عنوان گواهینامه حرفه‌ای معرفی‌شده، فعلاً آزمون تمرینی اصول بازار سرمایه در نسیم فعال است و شش عنوان دیگر در وضعیت به‌زودی قرار دارند.</div>
-          </details>
-          <details class="faq-item">
-            <summary>بعد از آزمون چه چیزی می‌فهمم؟</summary>
-            <div class="faq-answer">آزمون فرصتی برای سنجش دانسته‌ها و پیدا کردن مباحثی است که به تمرین بیشتری نیاز دارند. نتیجه را بهانه‌ای برای اصلاح مسیر مطالعه‌ات قرار بده.</div>
-          </details>
+          <details class="faq-item"><summary>در حال حاضر کدام آزمون فعال است؟</summary><div class="faq-answer">تمرکز فعلی نسیم روی آزمون گواهینامه اصول بازار سرمایه است. شش گواهینامه دیگر در فهرست قرار گرفته‌اند و آزمون‌های آن‌ها به‌زودی اضافه می‌شوند.</div></details>
+          <details class="faq-item"><summary>چرا نسخه نخست ۱۳۷ سؤال دارد، نه ۱۴۰ سؤال؟</summary><div class="faq-answer">سه سؤال در فایل منبع، تصویر یا گزینه کامل و خوانا ندارند. برای جلوگیری از ساخت گزینه یا پاسخ حدسی، فعلاً وارد نمره‌دهی نشده‌اند و پس از تکمیل منبع اضافه می‌شوند.</div></details>
+          <details class="faq-item"><summary>آیا مدت آزمون دقیقاً ۱۸۰ دقیقه است؟</summary><div class="faq-answer">۱۸۰ دقیقه زمان هدف است. زمان شروع ثبت و بعد از ارسال کنترل می‌شود؛ Google Forms تایمر اجباری و ارسال خودکار در پایان زمان ندارد.</div></details>
+          <details class="faq-item"><summary>پاسخ صحیح چه زمانی نمایش داده می‌شود؟</summary><div class="faq-answer">پاسخ صحیح و توضیح تشریحی پس از ثبت آزمون و انتشار نمره نمایش داده می‌شود، نه هنگام پاسخ‌دادن به سؤال‌ها.</div></details>
+          <details class="faq-item"><summary>اطلاعات ثبت‌نام کجا ذخیره می‌شود؟</summary><div class="faq-answer">نام، شماره همراه و اطلاعات ثبت‌نام در Google Sheets خصوصی مالک سامانه ذخیره می‌شوند و در مخزن GitHub سایت قرار نمی‌گیرند.</div></details>
         </div>
       </div>
     </section>
@@ -283,9 +210,9 @@
     <section class="telegram" id="contact">
       <div class="container telegram-inner">
         <div class="telegram-icon">➤</div>
-        <h2>کد تخفیف ۱۰۰٪ را از کانال تلگرام نسیم سرمایه بگیر!</h2>
+        <h2>اطلاعیه‌ها و آزمون‌های بعدی را دنبال کن</h2>
         <p dir="ltr">@vanasim_ir</p>
-        <a class="btn" href="https://t.me/vanasim_ir" target="_blank" rel="noopener">ورود به تلگرام <span>↗</span></a>
+        <a class="btn" href="https://t.me/vanasim_ir" target="_blank" rel="noopener">عضویت در کانال تلگرام <span>↗</span></a>
       </div>
     </section>
   </main>
@@ -293,21 +220,31 @@
   <footer>
     <div class="container">
       <div class="footer-card">
-        <div>
-          <div class="footer-brand"><span class="brand-mark">ن</span> نسیم سرمایه</div>
-          <p class="footer-copy">با آزمون‌های نسیم، سرمایه‌ی سوال‌ها را حل کن و پاسخ‌هایت را مرور کن. تا قبل از آزمون اصلی، یک‌بار دانسته‌هایت را محک بزن.</p>
-        </div>
-        <div class="footer-links">
-          <a href="#home">صفحه اصلی</a>
-          <a href="#faq">سوالات متداول</a>
-          <a href="https://t.me/vanasim_ir" target="_blank" rel="noopener">کانال تلگرام</a>
-        </div>
-        <div class="social">
-          <a href="https://t.me/vanasim_ir" target="_blank" rel="noopener" aria-label="تلگرام">➤</a>
-        </div>
+        <div><div class="footer-brand"><span class="brand-mark">ن</span> نسیم سرمایه</div><p class="footer-copy">فضایی برای تمرین، سنجش و مرور هدفمند گواهینامه‌های حرفه‌ای بازار سرمایه.</p></div>
+        <div class="footer-links"><a href="#home">صفحه اصلی</a><a href="#exam">آزمون اصول بازار سرمایه</a><a href="#certificates">همه گواهینامه‌ها</a><a href="https://t.me/vanasim_ir" target="_blank" rel="noopener">کانال تلگرام</a></div>
+        <div class="social"><a href="https://t.me/vanasim_ir" target="_blank" rel="noopener" aria-label="تلگرام">➤</a></div>
       </div>
       <div class="copyright">© نسیم سرمایه | استفاده از مطالب با ذکر منبع مجاز است.</div>
     </div>
   </footer>
+
+  <script>
+    // Set this to the deployed Google Apps Script Web App URL ending in /exec.
+    const NASIMFIN_APP_URL = '';
+    const startButton = document.getElementById('startExamButton');
+    const appStatus = document.getElementById('appStatus');
+    if (NASIMFIN_APP_URL) {
+      startButton.href = NASIMFIN_APP_URL;
+      startButton.target = '_blank';
+      startButton.rel = 'noopener';
+      appStatus.textContent = 'سامانه ثبت‌نام متصل است.';
+      document.querySelector('.exam-label').textContent = '● آزمون فعال';
+    } else {
+      startButton.addEventListener('click', event => {
+        event.preventDefault();
+        appStatus.textContent = 'برای فعال‌شدن ورود، آدرس Web App گوگل اسکریپت باید در تنظیمات این صفحه قرار بگیرد.';
+      });
+    }
+  </script>
 </body>
 </html>
