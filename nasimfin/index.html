@@ -92,7 +92,7 @@
         </div>
         <div class="exam-card">
           <div>
-            <span class="exam-label">● آزمون فعال در مسیر راه‌اندازی</span>
+            <span class="exam-label">● آزمون فعال</span>
             <h3>شبیه‌ساز آزمون گواهینامه اصول بازار سرمایه</h3>
             <p>مجموعه سؤال‌ها در هفت مبحث تنظیم شده است. در نسخه‌ای که اکنون آماده شده، ۱۳۷ سؤال چهارگزینه‌ای قابل استفاده وارد فرم می‌شوند. سه سؤال به‌دلیل نقص تصویر یا گزینه در فایل منبع، تا زمان تکمیل در نمره‌دهی قرار نمی‌گیرند.</p>
             <div class="exam-meta">
@@ -104,8 +104,8 @@
             </div>
           </div>
           <div class="exam-actions">
-            <a class="btn btn-primary" href="#start-exam" id="startExamButton">ثبت‌نام و ورود به آزمون <span>←</span></a>
-            <span class="app-status" id="appStatus">اتصال صفحه ورود پس از انتشار Web App تکمیل می‌شود.</span>
+            <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScTYN_IFqhZkgG_ojTI4jcTy_EqyzJoPQX7zDJ4zt0MZkvkmg/viewform?usp=dialog" target="_blank" rel="noopener">ورود به آزمون اصول بازار سرمایه <span>↗</span></a>
+            <span class="app-status">فرم آزمون در Google Forms باز می‌شود.</span>
           </div>
         </div>
         <p class="launch-note" id="start-exam">زمان شروع ثبت و پس از ارسال بررسی می‌شود؛ Google Forms تایمر اجباری یا ارسال خودکار در پایان ۱۸۰ دقیقه ندارد.</p>
@@ -228,23 +228,6 @@
     </div>
   </footer>
 
-  <script>
-    // Set this to the deployed Google Apps Script Web App URL ending in /exec.
-    const NASIMFIN_APP_URL = '';
-    const startButton = document.getElementById('startExamButton');
-    const appStatus = document.getElementById('appStatus');
-    if (NASIMFIN_APP_URL) {
-      startButton.href = NASIMFIN_APP_URL;
-      startButton.target = '_blank';
-      startButton.rel = 'noopener';
-      appStatus.textContent = 'سامانه ثبت‌نام متصل است.';
-      document.querySelector('.exam-label').textContent = '● آزمون فعال';
-    } else {
-      startButton.addEventListener('click', event => {
-        event.preventDefault();
-        appStatus.textContent = 'برای فعال‌شدن ورود، آدرس Web App گوگل اسکریپت باید در تنظیمات این صفحه قرار بگیرد.';
-      });
-    }
-  </script>
+
 </body>
 </html>
