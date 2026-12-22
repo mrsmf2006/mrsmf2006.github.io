@@ -509,6 +509,8 @@
             font-weight: 500;
         }
 
+        .system-section { grid-column: 1 / -1; }
+
         /* --- Companies Card (Apple 2026 Rotating Infinite Marquee Showcase) --- */
         .companies-card {
             grid-column: span 12;
