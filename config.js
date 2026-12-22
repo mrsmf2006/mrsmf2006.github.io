@@ -2,7 +2,7 @@ const DB = {
     en: {
         hero: {
             name: "Seyed Mohammad Fakhri",
-            role: "Technical Support Specialist",
+            role: "Research and Development Specialist",
             intro: "I work across infrastructure, product development, workflow design, software tools, and cloud support. Passionate about lifelong learning and solving problems of all sizes.",
             location: "Qom, Iran",
             email: "mf0682073@gmail.com"
@@ -146,7 +146,7 @@ const DB = {
     fa: {
         hero: {
             name: "سید محمد فخری",
-            role: "متخصص پشتیبانی فنی",
+            role: "متخصص تحقیق و توسعه",
             intro: "روی زیرساخت، توسعه محصول، طراحی گردش‌کار، ابزار نرم‌افزاری و پشتیبانی ابری کار می‌کنم. یادگیری پیوسته و حل مسئله، در هر مقیاسی، برایم جدی است.",
             location: "قم، ایران",
             email: "mf0682073@gmail.com"
