@@ -330,6 +330,8 @@ function renderHome(db) {
                 </div>
             </div>
 
+            ${systemMarkup()}
+
             <div class="bento-item companies-card">
                 <div class="companies-topbar">
                     <div class="companies-header">
@@ -362,8 +364,6 @@ function renderHome(db) {
                 <div class="metric-label">${t('metric_systems')}</div>
             </div>
         </div>
-
-        ${systemMarkup()}
 
         <div class="section-header">
             <div class="section-eyebrow">${ICONS.terminal}<span>${t('projects_kicker')}</span></div>
